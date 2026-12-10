@@ -13,12 +13,19 @@ tree, and shutting down cleanly.
 Search for TODO. There are nine.
 """
 
+import array
+import time
+
 import carla
 import rclpy
+from rclpy.executors import ExternalShutdownException, SingleThreadedExecutor
 from rclpy.node import Node
 from sensor_msgs.msg import Image, PointCloud2, NavSatFix, Imu
 from tf2_ros import StaticTransformBroadcaster
 import yaml
+
+# GP4: the controller's command, applied at the next tick (lock step).
+from ads_msgs.msg import VehicleCmd
 
 # The CARLA-to-ROS conversions already exist, in the package that backs the
 # L2 lecture demo. They handle the buffer layouts, the left-handed to
@@ -50,6 +57,57 @@ def time_is_up(sim_now, sim_start, max_sim_s):
     running one tick long.
     """
     return max_sim_s > 0.0 and sim_now - sim_start >= max_sim_s - 1e-6
+
+
+def ready_to_tick(last_tick_stamp, last_cmd_stamp, waited_s, timeout_s):
+    """GP4 lock step: (tick_now, timed_out).
+
+    Tick once the controller has answered the last tick: its command's stamp
+    (the frame it answers) is at or after the last tick's stamp, with a 1 ms
+    margin for the stamp's rounding. The first tick needs no answer. If no
+    answer has come after timeout_s seconds of waiting, tick anyway and say
+    so, so a node that stopped publishing cannot freeze the world.
+    """
+    if last_tick_stamp is None:
+        return True, False
+    if last_cmd_stamp is not None and last_cmd_stamp >= last_tick_stamp - 1e-3:
+        return True, False
+    if waited_s >= timeout_s:
+        return True, True
+    return False, False
+
+
+def to_carla_control(cmd):
+    """GP4: carla.VehicleControl arguments from an ads_msgs/VehicleCmd.
+
+    VehicleCmd.steer is positive to the LEFT (the map frame's way);
+    CARLA's steer is positive to the RIGHT, so the sign flips.
+    """
+    return {'throttle': min(max(float(cmd.throttle), 0.0), 1.0),
+            'steer': min(max(-float(cmd.steer), -1.0), 1.0),
+            'brake': min(max(float(cmd.brake), 0.0), 1.0)}
+
+
+class _ImageInfo:
+    """A carla.Image's size and time without its pixels (see camera_msg)."""
+
+    def __init__(self, image):
+        self.width, self.height = image.width, image.height
+        self.timestamp, self.raw_data = image.timestamp, b''
+
+
+def camera_msg(image, frame_id):
+    """GP4: image_to_msg's message, with the pixels set as an array.array.
+
+    image_to_msg sets msg.data to bytes, and ROS 2 Humble's message class
+    then checks every byte in Python: about 325 ms for one 1280x720 frame,
+    three cameras per tick, so each lock-step tick took about 1.1 s. An
+    array.array('B') is taken as it is (about 2 ms). Header, size, encoding
+    and step still come from image_to_msg.
+    """
+    msg = image_to_msg(_ImageInfo(image), frame_id, Image)
+    msg.data = array.array('B', bytes(image.raw_data))
+    return msg
 
 
 class SensorManager(Node):
@@ -144,6 +202,10 @@ class SensorManager(Node):
         self.declare_parameter('traffic.walkers', 0)
         self.declare_parameter('traffic.seed', 818)
 
+        # Declare GP4 parameters: lock step with the controller
+        self.declare_parameter('lock_step', False)
+        self.declare_parameter('cmd_timeout_s', 2.0)
+
         # CARLA connection parameters
         self.host = self.get_parameter("host").value
         self.port = self.get_parameter("port").value
@@ -233,8 +295,22 @@ class SensorManager(Node):
         self.traffic_walkers = self.get_parameter("traffic.walkers").value
         self.traffic_seed = self.get_parameter("traffic.seed").value
 
+        # GP4 Parameters
+        self.lock_step = self.get_parameter("lock_step").value
+        self.cmd_timeout_s = self.get_parameter("cmd_timeout_s").value
+        # GP4 lock step state: the latest command and its stamp, the last
+        # tick's simulated time and wall time, and the counts for the log.
+        self.last_cmd = None
+        self.last_cmd_stamp = None
+        self.last_tick_stamp = None
+        self.last_tick_wall = None
+        self.ticks = 0
+        self.timeouts = 0
+
         self.actors = []
         self.world = None
+        # GP4: set by _tick when max_sim_s is up; main() then stops spinning.
+        self.done = False
         # GP3: the ground-truth publisher, made in _setup when ground_truth
         # is true; _tick publishes with it after every tick.
         self.gt = None
@@ -317,8 +393,13 @@ class SensorManager(Node):
 
         # GP3: the car's true pose and the true boxes around it. They need
         # the vehicle, so this comes after the spawn.
+        # GP4: with lock_step on, it also attaches a collision sensor and
+        # publishes the light ahead and the speedometer; the sensor is an
+        # actor, so destroy() removes it with the rest.
         if self.ground_truth:
-            self.gt = GroundTruth(self, self.world, self.vehicle)
+            self.gt = GroundTruth(self, self.world, self.vehicle,
+                                  gp4=self.lock_step)
+            self.actors.extend(self.gt.actors)
             self.get_logger().info('Ground truth enabled.')
 
         # GP3: traffic. spawn() returns every actor it made, the walkers'
@@ -344,11 +425,23 @@ class SensorManager(Node):
             self.traffic_manager.ignore_lights_percentage(self.vehicle, 100.0)
             self.get_logger().info('Ego ignores traffic lights.')
 
+        # GP4: in lock step the controller's command is applied before
+        # every tick (see _tick).
+        if self.lock_step:
+            self.create_subscription(
+                VehicleCmd, '/control/vehicle_cmd', self._cmd_callback, 10)
+            self.get_logger().info(
+                f'Lock step on: ticks wait for /control/vehicle_cmd '
+                f'(timeout {self.cmd_timeout_s:.1f} s).')
+
         if self.get_parameter('synchronous_mode').value:
             dt = self.get_parameter('fixed_delta_seconds').value
             # GP3: max_sim_s counts from here (see _tick).
             self.sim_start = self.world.get_snapshot().timestamp.elapsed_seconds
-            self.timer = self.create_timer(dt, self._tick)
+            # GP4: in lock step the timer only polls, every 5 ms; _tick
+            # ticks when the controller has answered the last tick.
+            self.timer = self.create_timer(0.005 if self.lock_step else dt,
+                                           self._tick)
 
     # Taken from the Task 2 code block
     def _mount(self, name):
@@ -538,20 +631,17 @@ class SensorManager(Node):
         the data was captured rather than when Python got round to the
         callback. Task 3's timing analysis is meaningless otherwise.
         """
-        self.pub_rgb.publish(
-            image_to_msg(measurement, 'camera_rgb_front', Image))
+        self.pub_rgb.publish(camera_msg(measurement, 'camera_rgb_front'))
 
     def _depth_callback(self, measurement):
         # Viewable grey image instead of the raw 24-bit depth encoding.
         measurement.convert(carla.ColorConverter.LogarithmicDepth)
-        self.pub_depth.publish(
-            image_to_msg(measurement, 'camera_depth_front', Image))
+        self.pub_depth.publish(camera_msg(measurement, 'camera_depth_front'))
 
     def _semseg_callback(self, measurement):
         # Colour image instead of near-black class tags.
         measurement.convert(carla.ColorConverter.CityScapesPalette)
-        self.pub_semseg.publish(
-            image_to_msg(measurement, 'camera_semseg_front', Image))
+        self.pub_semseg.publish(camera_msg(measurement, 'camera_semseg_front'))
 
     def _lidar_callback(self, measurement):
         # Republish one LiDAR frame.
@@ -570,10 +660,39 @@ class SensorManager(Node):
         self.pub_imu.publish(imu_to_msg(measurement, 'imu_link'))  
 
     # ----------------------------------------------------------------------
+    def _cmd_callback(self, msg):
+        """GP4: keep the latest command; its stamp is the frame it answers."""
+        self.last_cmd = msg
+        self.last_cmd_stamp = msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9
+
     def _tick(self):
         """Advance the simulation by one step. Synchronous mode only."""
+        if self.lock_step:
+            # GP4: wait until the controller has answered the last tick, or
+            # cmd_timeout_s has passed (then tick anyway and log it).
+            waited = (0.0 if self.last_tick_wall is None
+                      else time.monotonic() - self.last_tick_wall)
+            tick_now, timed_out = ready_to_tick(
+                self.last_tick_stamp, self.last_cmd_stamp, waited,
+                self.cmd_timeout_s)
+            if not tick_now:
+                return
+            if timed_out:
+                self.timeouts += 1
+                self.get_logger().warn(
+                    f'Lock step: no /control/vehicle_cmd for the tick at '
+                    f'{self.last_tick_stamp:.3f} s after {waited:.2f} s; ticking '
+                    f'anyway (timeout {self.timeouts})')
+            if self.last_cmd is not None:
+                self.vehicle.apply_control(
+                    carla.VehicleControl(**to_carla_control(self.last_cmd)))
+
         self.world.tick()
         sim_now = self.world.get_snapshot().timestamp.elapsed_seconds
+        if self.lock_step:
+            self.last_tick_stamp = sim_now
+            self.last_tick_wall = time.monotonic()
+            self.ticks += 1
 
         # GP3: publish the truth right after the tick, with the tick's time,
         # so it carries the same stamp as the sensor data of this tick.
@@ -582,15 +701,21 @@ class SensorManager(Node):
 
         # GP3: after max_sim_s of simulated time, stop ticking and shut the
         # node down, so a recording of the drive ends by itself.
+        # GP4: by a flag that main() checks. rclpy.try_shutdown() here, inside
+        # the timer's own callback, waited for that callback to end and hung
+        # the node (found in the first GP4 run that reached its duration).
         if time_is_up(sim_now, self.sim_start, self.max_sim_s):
             self.get_logger().info(
                 f'{self.max_sim_s:.1f} s of simulated time done; shutting down.')
             self.timer.cancel()
-            rclpy.try_shutdown()
+            self.done = True
 
     # ----------------------------------------------------------------------
     def destroy(self):
         """Destroy every actor and hand the server back as we found it."""
+        if self.lock_step:
+            self.get_logger().info(
+                f'Lock step: {self.timeouts} timeouts in {self.ticks} ticks')
         self.get_logger().info(f'destroying {len(self.actors)} actors')
 
         for actor in reversed(self.actors):
@@ -623,8 +748,14 @@ def main(args=None):
     node = None
     try:
         node = SensorManager()
-        rclpy.spin(node)
-    except KeyboardInterrupt:
+        # Spin until Ctrl+C or until _tick says the drive's time is up; then
+        # destroy() runs with rclpy still up, so the sensors stop before
+        # their callbacks can publish on a shut-down context.
+        executor = SingleThreadedExecutor()
+        executor.add_node(node)
+        while rclpy.ok() and not node.done:
+            executor.spin_once(timeout_sec=0.1)
+    except (KeyboardInterrupt, ExternalShutdownException):
         pass
     finally:
         if node is not None:
