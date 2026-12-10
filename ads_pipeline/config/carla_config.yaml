@@ -40,14 +40,14 @@ sensor_manager:
     # --- GP3: ground truth, traffic and the length of the drive ----------
     # record_gp3_launch.py turns on autopilot, ground_truth and
     # ignore_lights and sets max_sim_s to its duration, so they stay off
-    # here. The traffic is the GP3 drive's: 80 vehicles and 150 walkers
-    # with seed 818. Set both counts to 0 for an empty town.
+    # here. GP4's runs use 40 vehicles and 80 walkers (the GP3 drive had
+    # 80 and 150) with seed 818. Set both counts to 0 for an empty town.
     ground_truth: false
     ignore_lights: false
     max_sim_s: 0.0                              # 0 = run until Ctrl+C
     traffic:
-      vehicles: 80
-      walkers: 150
+      vehicles: 40
+      walkers: 80
       seed: 818
 
     # --- Mount transforms, metres and degrees -----------------------------

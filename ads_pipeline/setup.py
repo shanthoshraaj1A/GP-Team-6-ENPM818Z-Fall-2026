@@ -39,6 +39,9 @@ setup(
             'localization_node = ads_pipeline.localization_node:main',
             'fusion_node = ads_pipeline.fusion_node:main',
             'tracker_node = ads_pipeline.tracker_node:main',
+            'planner_node = ads_pipeline.planner_node:main',
+            'behavior_node = ads_pipeline.behavior_node:main',
+            'controller_node = ads_pipeline.controller_node:main',
         ],
     },
 )
