@@ -1,0 +1,10 @@
+run_ekf: vehicle tracks ahead of the car: 3068, median 18.4 m, 90th percentile 29.3 m, max 39.1 m
+   real vehicles in our lane  0-10 m ahead: all ticks  1034, tracked   827 (80%); car moving    83, tracked    18 (22%)
+   real vehicles in our lane 10-20 m ahead: all ticks  2107, tracked   125 (6%); car moving   283, tracked    14 (5%)
+   real vehicles in our lane 20-30 m ahead: all ticks  1595, tracked    43 (3%); car moving   218, tracked    27 (12%)
+   real vehicles in our lane 30-40 m ahead: all ticks  1076, tracked     2 (0%); car moving   197, tracked     1 (1%)
+run_truth: vehicle tracks ahead of the car: 1541, median 20.7 m, 90th percentile 29.5 m, max 38.2 m
+   real vehicles in our lane  0-10 m ahead: all ticks     0, tracked     0 (-); car moving     0, tracked     0 (-)
+   real vehicles in our lane 10-20 m ahead: all ticks    89, tracked    63 (71%); car moving     0, tracked     0 (-)
+   real vehicles in our lane 20-30 m ahead: all ticks   101, tracked    62 (61%); car moving     0, tracked     0 (-)
+   real vehicles in our lane 30-40 m ahead: all ticks   138, tracked     8 (6%); car moving     1, tracked     0 (0%)

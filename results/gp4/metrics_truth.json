@@ -1,0 +1,11 @@
+{
+ "route_completion": 1.0,
+ "collisions": 0,
+ "pedestrian_hits": 0,
+ "red_light_violations": 0,
+ "cross_track_mean_m": 0.031212097922750388,
+ "cross_track_max_m": 0.6804624106017042,
+ "mean_speed_mps": 4.3060345055161156,
+ "replans": 0,
+ "duration_s": 124.050001849
+}

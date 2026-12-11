@@ -1,0 +1,67 @@
+{
+ "run": "ekf",
+ "pose_used": "ekf",
+ "bag": "run_ekf",
+ "arrived_after_s": 170.9,
+ "first_path_after_s": 2.3,
+ "paths_published": 1,
+ "state_time_s": {
+  "EMERGENCY_STOP": 49.54999999999998,
+  "LANE_FOLLOW": 79.40000000000003,
+  "OBSTACLE_AVOIDANCE": 0.20000000000001705,
+  "STOP": 41.749999999999964
+ },
+ "state_episodes": {
+  "EMERGENCY_STOP": 8,
+  "LANE_FOLLOW": 6,
+  "OBSTACLE_AVOIDANCE": 1,
+  "STOP": 6
+ },
+ "stopped_s": 81.64999999999995,
+ "stopped_after_first_path_s": 81.29999999999995,
+ "mean_speed_mps": 3.1251007743906647,
+ "ekf_error_m": {
+  "mean": 0.3018273451274777,
+  "rmse": 0.35853268292368323,
+  "p95": 0.6660735409186835,
+  "max": 1.319521672424452,
+  "samples": 3373
+ },
+ "time_moving_s": 89.25000000000004,
+ "mean_speed_when_moving_mps": 6.224714701342522,
+ "cross_track_after_first_path_m": {
+  "mean": 0.12145246400619995,
+  "max": 0.5713975881998273,
+  "max_at_s": 36.35,
+  "ekf_error_at_max": 0.4030133812416675,
+  "state_at_max": "LANE_FOLLOW",
+  "speed_at_max": 7.008681374111957
+ },
+ "cross_track_after_settle_m": {
+  "from_s": 6.3,
+  "mean": 0.11760977370912867,
+  "max": 0.5713975881998273,
+  "max_at_s": 36.35
+ },
+ "cross_track_with_startup_m": {
+  "mean": 0.14323142569790442,
+  "max": 2.6348597599291996,
+  "max_at_s": 0.0
+ },
+ "pose_used_to_path_m": {
+  "mean": 0.13068229233751916,
+  "max": 0.9124418933175845
+ },
+ "trigger2_pose_to_nearest_waypoint_m": {
+  "max": 1.8988260897901106,
+  "max_at_s": 81.8,
+  "ticks_over_max_deviation": 0,
+  "max_deviation": 2.0
+ },
+ "trigger1_ticks_with_standing_vehicle_on_path": 0,
+ "behavior_recomputed_differs_ticks": {
+  "EMERGENCY_STOP (recomputed LANE_FOLLOW)": 22,
+  "EMERGENCY_STOP (recomputed STOP)": 113
+ },
+ "ticks": 3419
+}

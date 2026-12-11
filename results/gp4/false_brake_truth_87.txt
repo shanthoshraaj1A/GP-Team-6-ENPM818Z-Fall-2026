@@ -1,0 +1,43 @@
+--- t = 87.75 s (sim 93.05)
+car (truth): x 144.24  y -330.59  yaw -0.000  speed 7.52 m/s
+EKF pose (localization): -0.86 m ahead, -0.13 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.43  brake 0.00  steer +0.000
+light: Green, stop line nan m ahead
+tracks within 25 m: 1
+  track   35 pedestrian   12.2 ahead  -4.3 left  speed 1.23
+real objects within 25 m: 4
+  truth  214 vehicle     -24.2 ahead  +4.0 left  speed nan  size 5.2 x 1.9 x 1.6 m
+  truth  275 pedestrian  -14.9 ahead  -5.2 left  speed nan  size 0.4 x 0.4 x 1.9 m
+  truth  233 vehicle       8.1 ahead  +3.9 left  speed nan  size 10.3 x 3.9 x 4.3 m
+  truth  284 pedestrian   12.0 ahead  -4.3 left  speed nan  size 0.4 x 0.4 x 1.9 m
+--- t = 87.80 s (sim 93.10)
+car (truth): x 144.62  y -330.59  yaw -0.000  speed 7.56 m/s
+EKF pose (localization): -0.60 m ahead, -0.17 m left of the true car
+planner: 1 path(s) published so far
+behavior: OBSTACLE_AVOIDANCE, target 3.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.000
+light: Green, stop line nan m ahead
+tracks within 25 m: 2
+  track   36 vehicle       5.7 ahead  +2.7 left  speed 0.62
+  track   35 pedestrian   11.9 ahead  -4.3 left  speed 1.22
+real objects within 25 m: 4
+  truth  214 vehicle     -24.6 ahead  +4.0 left  speed 0.00  size 5.2 x 1.9 x 1.6 m
+  truth  275 pedestrian  -15.2 ahead  -5.2 left  speed 1.40  size 0.4 x 0.4 x 1.9 m
+  truth  233 vehicle       7.4 ahead  +3.9 left  speed 7.99  size 10.3 x 3.9 x 4.3 m
+  truth  284 pedestrian   11.7 ahead  -4.3 left  speed 1.15  size 0.4 x 0.4 x 1.9 m
+--- t = 87.85 s (sim 93.15)
+car (truth): x 144.99  y -330.59  yaw -0.000  speed 7.49 m/s
+EKF pose (localization): -0.65 m ahead, -0.17 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.000
+light: Green, stop line nan m ahead
+tracks within 25 m: 2
+  track   36 vehicle       5.5 ahead  +2.6 left  speed 1.09
+  track   35 pedestrian   11.5 ahead  -4.4 left  speed 1.21
+real objects within 25 m: 3
+  truth  275 pedestrian  -15.5 ahead  -5.2 left  speed 1.40  size 0.4 x 0.4 x 1.9 m
+  truth  233 vehicle       6.6 ahead  +3.9 left  speed 7.99  size 10.3 x 3.9 x 4.3 m
+  truth  284 pedestrian   11.3 ahead  -4.3 left  speed 1.14  size 0.4 x 0.4 x 1.9 m
