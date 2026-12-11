@@ -1,0 +1,278 @@
+--- t = 104.65 s (sim 110.52)
+car (truth): x 272.22  y -330.48  yaw -0.015  speed 7.57 m/s
+EKF pose (localization): -0.21 m ahead, +0.14 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer -0.013
+light: Red, stop line 44.8 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 5
+  truth  215 vehicle     -33.4 ahead  -0.6 left  speed nan  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -16.3 ahead  -0.4 left  speed nan  size 3.7 x 1.8 x 1.5 m
+  truth  262 pedestrian  -16.1 ahead  -5.5 left  speed nan  size 0.5 x 0.5 x 1.1 m
+  truth  261 pedestrian   29.2 ahead  -3.2 left  speed nan  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      37.3 ahead  +0.4 left  speed nan  size 3.9 x 1.9 x 1.9 m
+--- t = 105.15 s (sim 111.02)
+car (truth): x 276.00  y -330.57  yaw -0.025  speed 7.57 m/s
+EKF pose (localization): -0.29 m ahead, +0.19 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer -0.007
+light: Red, stop line 41.0 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 6
+  truth  215 vehicle     -33.4 ahead  -0.9 left  speed 7.54  size 4.4 x 1.8 x 2.0 m
+  truth  262 pedestrian  -19.2 ahead  -5.7 left  speed 1.25  size 0.5 x 0.5 x 1.1 m
+  truth  243 vehicle     -16.2 ahead  -0.4 left  speed 7.68  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian   25.9 ahead  -2.9 left  speed 0.91  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      33.5 ahead  +0.8 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      39.2 ahead  +0.9 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+--- t = 105.65 s (sim 111.52)
+car (truth): x 279.79  y -330.66  yaw -0.021  speed 7.57 m/s
+EKF pose (localization): -0.24 m ahead, -0.02 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.015
+light: Red, stop line 37.2 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 6
+  truth  215 vehicle     -33.1 ahead  -0.6 left  speed 8.16  size 4.4 x 1.8 x 2.0 m
+  truth  262 pedestrian  -22.5 ahead  -5.6 left  speed 0.98  size 0.5 x 0.5 x 1.1 m
+  truth  243 vehicle     -16.2 ahead  -0.3 left  speed 7.72  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian   22.5 ahead  -3.1 left  speed 0.84  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      29.8 ahead  +0.7 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      35.4 ahead  +0.8 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+--- t = 106.15 s (sim 112.02)
+car (truth): x 283.57  y -330.70  yaw -0.005  speed 7.57 m/s
+EKF pose (localization): -0.34 m ahead, -0.02 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.011
+light: Red, stop line 33.4 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 6
+  truth  215 vehicle     -33.0 ahead  -0.1 left  speed 7.83  size 4.4 x 1.8 x 2.0 m
+  truth  262 pedestrian  -25.8 ahead  -5.2 left  speed 1.02  size 0.5 x 0.5 x 1.1 m
+  truth  243 vehicle     -16.2 ahead  +0.0 left  speed 7.44  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian   19.1 ahead  -3.4 left  speed 0.81  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      26.0 ahead  +0.2 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      31.6 ahead  +0.3 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+--- t = 106.65 s (sim 112.52)
+car (truth): x 287.35  y -330.68  yaw 0.006  speed 7.57 m/s
+EKF pose (localization): -0.78 m ahead, +0.03 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.001
+light: Red, stop line 29.6 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 6
+  truth  215 vehicle     -32.8 ahead  +0.3 left  speed 7.96  size 4.4 x 1.8 x 2.0 m
+  truth  262 pedestrian  -29.2 ahead  -4.9 left  speed 1.00  size 0.5 x 0.5 x 1.1 m
+  truth  243 vehicle     -16.2 ahead  +0.2 left  speed 7.54  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian   15.7 ahead  -3.6 left  speed 0.79  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      22.2 ahead  -0.1 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      27.8 ahead  -0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+--- t = 107.15 s (sim 113.02)
+car (truth): x 291.14  y -330.67  yaw 0.001  speed 7.57 m/s
+EKF pose (localization): -0.64 m ahead, +0.14 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer -0.007
+light: Red, stop line 25.9 m ahead
+tracks within 40 m: 1
+  track   46 pedestrian   11.8 ahead  -3.4 left  speed 0.75
+real objects within 40 m: 7
+  truth  215 vehicle     -32.7 ahead  +0.1 left  speed 7.70  size 4.4 x 1.8 x 2.0 m
+  truth  262 pedestrian  -32.4 ahead  -5.1 left  speed 1.04  size 0.5 x 0.5 x 1.1 m
+  truth  243 vehicle     -16.4 ahead  +0.1 left  speed 7.30  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian   12.3 ahead  -3.6 left  speed 0.71  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      18.4 ahead  +0.0 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      24.0 ahead  +0.0 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      36.5 ahead  +0.0 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+--- t = 107.65 s (sim 113.52)
+car (truth): x 294.92  y -330.70  yaw -0.010  speed 7.57 m/s
+EKF pose (localization): +0.03 m ahead, +0.04 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.008
+light: Red, stop line 22.1 m ahead
+tracks within 40 m: 1
+  track   46 pedestrian    9.3 ahead  -3.4 left  speed 1.79
+real objects within 40 m: 8
+  truth  262 pedestrian  -35.6 ahead  -5.5 left  speed 1.16  size 0.5 x 0.5 x 1.1 m
+  truth  215 vehicle     -32.6 ahead  -0.2 left  speed 7.81  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -16.4 ahead  -0.1 left  speed 7.53  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    8.9 ahead  -3.5 left  speed 0.75  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      14.6 ahead  +0.2 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      20.3 ahead  +0.3 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      32.7 ahead  +0.4 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      39.3 ahead  +0.5 left  speed 0.04  size 5.2 x 2.6 x 2.5 m
+--- t = 108.15 s (sim 114.02)
+car (truth): x 297.84  y -330.72  yaw -0.011  speed 2.12 m/s
+EKF pose (localization): +0.50 m ahead, +0.30 m left of the true car
+planner: 1 path(s) published so far
+behavior: STOP, target 8.00 m/s
+controller: throttle 0.75  brake 0.00  steer -0.029
+light: Red, stop line 19.2 m ahead
+tracks within 40 m: 1
+  track   46 pedestrian    7.2 ahead  -3.3 left  speed 1.76
+real objects within 40 m: 9
+  truth  262 pedestrian  -38.0 ahead  -5.5 left  speed 0.95  size 0.5 x 0.5 x 1.1 m
+  truth  215 vehicle     -31.7 ahead  -0.2 left  speed 7.67  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -15.6 ahead  -0.1 left  speed 7.36  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    6.6 ahead  -3.5 left  speed 1.29  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      11.7 ahead  +0.2 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      17.3 ahead  +0.3 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      29.8 ahead  +0.5 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      36.4 ahead  +0.5 left  speed 0.04  size 5.2 x 2.6 x 2.5 m
+  truth  207 vehicle      37.0 ahead +11.1 left  speed 0.20  size 5.0 x 2.0 x 1.5 m
+--- t = 108.65 s (sim 114.52)
+car (truth): x 299.10  y -330.75  yaw -0.016  speed 3.06 m/s
+EKF pose (localization): +0.64 m ahead, +0.07 m left of the true car
+planner: 1 path(s) published so far
+behavior: STOP, target 8.00 m/s
+controller: throttle 0.75  brake 0.00  steer +0.022
+light: Red, stop line 17.9 m ahead
+tracks within 40 m: 0
+real objects within 40 m: 10
+  truth  262 pedestrian  -38.8 ahead  -5.7 left  speed 0.93  size 0.5 x 0.5 x 1.1 m
+  truth  215 vehicle     -29.2 ahead  -0.3 left  speed 7.44  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -13.4 ahead  -0.1 left  speed 7.06  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    6.0 ahead  -3.4 left  speed 1.31  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle      10.5 ahead  +0.3 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      16.1 ahead  +0.4 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      28.5 ahead  +0.6 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      35.2 ahead  +0.7 left  speed 0.04  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      35.3 ahead +18.8 left  speed 0.00  size 5.9 x 2.0 x 2.6 m
+  truth  207 vehicle      35.7 ahead +11.2 left  speed 0.25  size 5.0 x 2.0 x 1.5 m
+--- t = 109.15 s (sim 115.02)
+car (truth): x 300.89  y -330.75  yaw -0.007  speed 4.12 m/s
+EKF pose (localization): +0.25 m ahead, +0.14 m left of the true car
+planner: 1 path(s) published so far
+behavior: STOP, target 7.77 m/s
+controller: throttle 0.75  brake 0.00  steer +0.005
+light: Red, stop line 16.1 m ahead
+tracks within 40 m: 1
+  track   46 pedestrian    5.3 ahead  -3.4 left  speed 1.41
+real objects within 40 m: 9
+  truth  215 vehicle     -27.5 ahead  -0.1 left  speed 7.08  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -13.4 ahead  +0.0 left  speed 3.52  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    4.9 ahead  -3.5 left  speed 1.31  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       8.7 ahead  +0.2 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      14.3 ahead  +0.2 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      26.7 ahead  +0.3 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      33.4 ahead  +0.4 left  speed 0.04  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      33.7 ahead +18.4 left  speed 0.00  size 5.9 x 2.0 x 2.6 m
+  truth  207 vehicle      34.0 ahead +10.9 left  speed 0.02  size 5.0 x 2.0 x 1.5 m
+--- t = 109.65 s (sim 115.52)
+car (truth): x 303.19  y -330.77  yaw -0.005  speed 4.60 m/s
+EKF pose (localization): +0.27 m ahead, +0.05 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.022
+light: Red, stop line 13.8 m ahead
+tracks within 40 m: 1
+  track   52 vehicle      30.8 ahead +17.0 left  speed 1.28
+real objects within 40 m: 10
+  truth  215 vehicle     -27.9 ahead  +0.0 left  speed 3.72  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -13.9 ahead  +0.1 left  speed 3.62  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    3.1 ahead  -3.5 left  speed 1.18  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       6.4 ahead  +0.2 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      12.0 ahead  +0.2 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      24.4 ahead  +0.3 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      31.1 ahead  +0.3 left  speed 0.06  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      31.4 ahead +18.4 left  speed 0.00  size 5.9 x 2.0 x 2.6 m
+  truth  207 vehicle      31.8 ahead +10.7 left  speed 0.23  size 5.0 x 2.0 x 1.5 m
+  truth  233 vehicle      37.8 ahead  +3.3 left  speed 0.05  size 10.3 x 3.9 x 4.3 m
+--- t = 110.15 s (sim 116.02)
+car (truth): x 304.75  y -330.76  yaw 0.004  speed 1.85 m/s
+EKF pose (localization): -0.03 m ahead, +0.04 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 0.46  steer +0.015
+light: Red, stop line 12.2 m ahead
+tracks within 40 m: 1
+  track   57 vehicle      29.2 ahead +17.8 left  speed 0.23
+real objects within 40 m: 12
+  truth  215 vehicle     -28.0 ahead  +0.3 left  speed 3.07  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -13.5 ahead  +0.2 left  speed 3.88  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    2.0 ahead  -3.5 left  speed 0.96  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       4.8 ahead  +0.1 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      10.4 ahead  +0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      22.9 ahead  +0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      29.6 ahead  +0.0 left  speed 0.00  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      30.0 ahead +18.1 left  speed 0.00  size 5.9 x 2.0 x 2.6 m
+  truth  211 vehicle      30.1 ahead +25.4 left  speed 0.00  size 5.6 x 2.1 x 2.0 m
+  truth  207 vehicle      30.3 ahead +10.3 left  speed 0.11  size 5.0 x 2.0 x 1.5 m
+  truth  233 vehicle      36.3 ahead  +3.0 left  speed 0.06  size 10.3 x 3.9 x 4.3 m
+  truth  248 pedestrian   38.5 ahead  -5.2 left  speed 0.34  size 0.4 x 0.4 x 1.9 m
+--- t = 110.65 s (sim 116.52)
+car (truth): x 304.82  y -330.76  yaw 0.006  speed 0.00 m/s
+EKF pose (localization): +0.86 m ahead, -0.09 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.040
+light: Red, stop line 12.2 m ahead
+tracks within 40 m: 1
+  track   57 vehicle      30.2 ahead +18.0 left  speed 1.56
+real objects within 40 m: 13
+  truth  219 vehicle     -38.7 ahead  +0.4 left  speed 5.23  size 4.2 x 1.8 x 1.5 m
+  truth  215 vehicle     -26.1 ahead  +0.3 left  speed 3.89  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -12.0 ahead  +0.2 left  speed 3.13  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    2.3 ahead  -3.4 left  speed 0.82  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       4.7 ahead  +0.1 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      10.4 ahead  +0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      22.8 ahead  +0.0 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      29.5 ahead  -0.0 left  speed 0.08  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      30.0 ahead +18.0 left  speed 0.05  size 5.9 x 2.0 x 2.6 m
+  truth  211 vehicle      30.0 ahead +25.3 left  speed 0.00  size 5.6 x 2.1 x 2.0 m
+  truth  207 vehicle      30.3 ahead +10.2 left  speed 0.23  size 5.0 x 2.0 x 1.5 m
+  truth  233 vehicle      36.3 ahead  +2.9 left  speed 0.06  size 10.3 x 3.9 x 4.3 m
+  truth  248 pedestrian   38.3 ahead  -5.3 left  speed 0.25  size 0.4 x 0.4 x 1.9 m
+--- t = 111.15 s (sim 117.02)
+car (truth): x 304.82  y -330.76  yaw 0.006  speed 0.00 m/s
+EKF pose (localization): +0.50 m ahead, -0.07 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.037
+light: Red, stop line 12.2 m ahead
+tracks within 40 m: 2
+  track   55 vehicle       3.7 ahead  +0.6 left  speed 0.35
+  track   58 vehicle       3.7 ahead  -0.0 left  speed 0.15
+real objects within 40 m: 13
+  truth  219 vehicle     -36.1 ahead  +0.4 left  speed 5.18  size 4.2 x 1.8 x 1.5 m
+  truth  215 vehicle     -23.8 ahead  +0.3 left  speed 4.62  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle     -10.4 ahead  +0.2 left  speed 3.17  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    2.6 ahead  -3.4 left  speed 0.58  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       4.7 ahead  +0.1 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      10.4 ahead  +0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      22.8 ahead  +0.0 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      29.5 ahead  -0.0 left  speed 0.01  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      30.0 ahead +17.8 left  speed 0.33  size 5.9 x 2.0 x 2.6 m
+  truth  211 vehicle      30.0 ahead +25.3 left  speed 0.00  size 5.6 x 2.1 x 2.0 m
+  truth  207 vehicle      30.3 ahead +10.1 left  speed 0.17  size 5.0 x 2.0 x 1.5 m
+  truth  233 vehicle      36.3 ahead  +2.9 left  speed 0.05  size 10.3 x 3.9 x 4.3 m
+  truth  248 pedestrian   38.1 ahead  -5.3 left  speed 0.31  size 0.4 x 0.4 x 1.9 m
+--- t = 111.65 s (sim 117.52)
+car (truth): x 304.82  y -330.76  yaw 0.006  speed 0.00 m/s
+EKF pose (localization): +0.44 m ahead, -0.10 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.043
+light: Red, stop line 12.2 m ahead
+tracks within 40 m: 1
+  track   55 vehicle       3.7 ahead  +0.8 left  speed 0.30
+real objects within 40 m: 13
+  truth  219 vehicle     -33.7 ahead  +0.3 left  speed 4.74  size 4.2 x 1.8 x 1.5 m
+  truth  215 vehicle     -21.2 ahead  +0.3 left  speed 5.25  size 4.4 x 1.8 x 2.0 m
+  truth  243 vehicle      -8.8 ahead  +0.2 left  speed 3.19  size 3.7 x 1.8 x 1.5 m
+  truth  261 pedestrian    2.8 ahead  -3.3 left  speed 0.43  size 0.5 x 0.5 x 1.1 m
+  truth  210 vehicle       4.7 ahead  +0.1 left  speed 0.00  size 3.9 x 1.9 x 1.9 m
+  truth  241 vehicle      10.4 ahead  +0.1 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  230 vehicle      22.8 ahead  +0.0 left  speed 0.00  size 4.9 x 1.8 x 1.5 m
+  truth  237 vehicle      29.6 ahead  -0.0 left  speed 0.09  size 5.2 x 2.6 x 2.5 m
+  truth  213 vehicle      30.0 ahead +17.8 left  speed 0.10  size 5.9 x 2.0 x 2.6 m
+  truth  211 vehicle      30.0 ahead +25.3 left  speed 0.00  size 5.6 x 2.1 x 2.0 m
+  truth  207 vehicle      30.3 ahead +10.0 left  speed 0.24  size 5.0 x 2.0 x 1.5 m
+  truth  233 vehicle      36.3 ahead  +2.9 left  speed 0.05  size 10.3 x 3.9 x 4.3 m
+  truth  248 pedestrian   37.9 ahead  -5.3 left  speed 0.53  size 0.4 x 0.4 x 1.9 m

@@ -1,0 +1,17 @@
+# ekf: behavior episodes other than LANE_FOLLOW (t from the first tick, s)
+# start  end  dur  state  | true speed at start, min | light | nearest track ahead (dist along path, class, id, speed) | nearest real object ahead (dist, class, off path, speed) | EKF error | cmd throttle/brake | recomputed state
+  40.85   75.30 34.50  STOP               | v 7.57, min 0.00 | Yellow 19.8 | trk inf   nan | gt inf  nan nan | ekf 0.34 | cmd 0.32/0.00 | STOP
+ 107.65  108.05  0.45  EMERGENCY_STOP     | v 7.57, min 4.07 | Red 22.1 | trk inf   nan | gt 14.0 vehicle 0.00 0.00 | ekf 0.05 | cmd 0.00/1.00 | LANE_FOLLOW
+ 108.10  109.45  1.40  STOP               | v 3.05, min 2.09 | Red 19.3 | trk inf   nan | gt 12.0 vehicle 0.00 0.00 | ekf 0.41 | cmd 0.75/0.00 | STOP
+ 109.50  122.85 13.40  EMERGENCY_STOP     | v 4.85, min 0.00 | Red 14.5 | trk inf   nan | gt 8.0 vehicle 0.00 0.00 | ekf 0.42 | cmd 0.00/1.00 | STOP
+ 125.00  159.15 34.20  EMERGENCY_STOP     | v 4.27, min 0.00 | Green 8.0 | trk inf   nan | gt 6.0 vehicle 0.00 0.00 | ekf 0.09 | cmd 0.00/1.00 | LANE_FOLLOW
+ 159.20  160.40  1.25  STOP               | v 0.00, min 0.00 | Red 6.1 | trk inf   nan | gt 6.0 vehicle 0.00 3.50 | ekf 0.47 | cmd 0.75/0.00 | STOP
+ 160.45  160.45  0.05  EMERGENCY_STOP     | v 2.38, min 2.38 | Red 4.8 | trk 8.0 vehicle 96 0.18 | gt 10.0 vehicle 0.00 3.37 | ekf 0.66 | cmd 0.00/1.00 | EMERGENCY_STOP
+ 160.50  163.40  2.95  STOP               | v 2.42, min 0.00 | Red 4.7 | trk 10.0 vehicle 96 0.62 | gt 10.0 vehicle 0.00 3.55 | ekf 0.40 | cmd 0.75/0.00 | STOP
+ 163.45  164.00  0.60  EMERGENCY_STOP     | v 0.12, min 0.00 | Red 1.0 | trk 8.0 vehicle 109 3.50 | gt 12.1 vehicle 1.26 0.02 | ekf 0.17 | cmd 0.00/1.00 | EMERGENCY_STOP
+ 164.05  164.55  0.55  STOP               | v 0.00, min 0.00 | Red 1.0 | trk 12.1 vehicle 108 0.11 | gt 12.1 vehicle 1.75 1.74 | ekf 0.32 | cmd 0.75/0.00 | STOP
+ 164.60  164.80  0.25  EMERGENCY_STOP     | v 0.07, min 0.00 | Red 1.0 | trk 2.0 vehicle 114 1.92 | gt inf  nan nan | ekf 0.32 | cmd 0.00/1.00 | EMERGENCY_STOP
+ 164.85  165.90  1.10  STOP               | v 0.00, min 0.00 | Red 1.0 | trk inf   nan | gt inf  nan nan | ekf 0.74 | cmd 0.60/0.00 | STOP
+ 165.95  166.10  0.20  OBSTACLE_AVOIDANCE | v 0.00, min 0.00 | Green 1.0 | trk 12.1 vehicle 122 0.10 | gt inf  nan nan | ekf 0.44 | cmd 0.75/0.00 | OBSTACLE_AVOIDANCE
+ 167.40  167.65  0.30  EMERGENCY_STOP     | v 2.83, min 2.19 | Green -0.8 | trk 0.0 vehicle 124 5.30 | gt inf  nan nan | ekf 0.44 | cmd 0.00/1.00 | EMERGENCY_STOP
+ 167.80  168.05  0.30  EMERGENCY_STOP     | v 1.88, min 0.00 | Green -1.8 | trk 6.1 vehicle 129 0.53 | gt inf  nan nan | ekf 0.29 | cmd 0.00/1.00 | EMERGENCY_STOP

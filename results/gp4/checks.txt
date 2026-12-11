@@ -1,0 +1,19 @@
+## python3 tools/gp4_checks/gp4_route_lengths.py
+rig A: 535.2 m (page 535.2), 264 nodes, 263 expanded, 1 ms
+rig B: 577.6 m (page 577.6), 276 nodes, 673 expanded, 1 ms
+rig C: 618.9 m (page 618.9), 300 nodes, 1000 expanded, 2 ms
+rig D: 619.4 m (page 619.4), 298 nodes, 524 expanded, 1 ms
+rig E: 534.9 m (page 534.9), 262 nodes, 408 expanded, 1 ms
+
+## python3 tools/gp4_checks/gp4_image_msg_timing.py
+image_to_msg (msg.data = bytes):       334.8 ms
+msg.data = array.array("B", bytes):      1.9 ms
+python optimize flag (-O): False
+
+## python3 tools/gp4_checks/gp4_camera_msg_check.py
+image_to_msg 323.0 ms, camera_msg 2.0 ms
+identical message: True
+
+## python3 tools/gp4_checks/gp4_tick_time.py ../results/gp4/logs/run_ekf.log ../results/gp4/logs/run_truth.log
+run_ekf.log: 6000 ticks, 0 timeouts, 352.6 s wall time, 58.8 ms per tick
+run_truth.log: 6000 ticks, 0 timeouts, 336.5 s wall time, 56.1 ms per tick

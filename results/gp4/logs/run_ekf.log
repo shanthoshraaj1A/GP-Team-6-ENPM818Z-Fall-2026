@@ -1,0 +1,139 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-24-22-43-05-912754-kaustubh-20923
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ros2-1]: process started with pid [20924]
+[INFO] [sensor_manager-2]: process started with pid [20926]
+[INFO] [detector_node-3]: process started with pid [20928]
+[INFO] [gnss_outage-4]: process started with pid [20930]
+[INFO] [localization_node-5]: process started with pid [20932]
+[INFO] [fusion_node-6]: process started with pid [20934]
+[INFO] [tracker_node-7]: process started with pid [20936]
+[INFO] [planner_node-8]: process started with pid [20938]
+[INFO] [behavior_node-9]: process started with pid [20940]
+[INFO] [controller_node-10]: process started with pid [20942]
+[ros2-1] stdin is not a terminal device. Keyboard handling disabled.[INFO] [1795560186.512918419] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[ros2-1] [INFO] [1795560186.519697722] [rosbag2_recorder]: Listening for topics...
+[ros2-1] [INFO] [1795560186.519703291] [rosbag2_recorder]: Event publisher thread: Starting
+[ros2-1] [INFO] [1795560186.522690298] [rosbag2_recorder]: Subscribed to topic '/perception/tracks'
+[ros2-1] [INFO] [1795560186.523910583] [rosbag2_recorder]: Subscribed to topic '/localization/pose'
+[ros2-1] [INFO] [1795560186.525087203] [rosbag2_recorder]: Subscribed to topic '/localization/odom'
+[ros2-1] [INFO] [1795560186.525890058] [rosbag2_recorder]: Subscribed to topic '/control/vehicle_cmd'
+[ros2-1] [INFO] [1795560186.525947566] [rosbag2_recorder]: Recording...
+[ros2-1] [INFO] [1795560186.627667836] [rosbag2_recorder]: Subscribed to topic '/behavior/state'
+[ros2-1] [INFO] [1795560186.628302022] [rosbag2_recorder]: Subscribed to topic '/behavior/target_speed'
+[ros2-1] [INFO] [1795560186.729665807] [rosbag2_recorder]: Subscribed to topic '/planning/path'
+[detector_node-3] [INFO] [1795560188.022040961] [detector_node]: detector_node: yolo from yolov8s.pt, confidence 0.50, device cuda
+[sensor_manager-2] [INFO] [1795560192.401842081] [sensor_manager]: Spawned vehicle.toyota.prius at spawn point 71.
+[sensor_manager-2] [INFO] [1795560192.403692743] [sensor_manager]: RGB camera sensor attached.
+[sensor_manager-2] [INFO] [1795560192.404691254] [sensor_manager]: Depth camera sensor attached.
+[sensor_manager-2] [INFO] [1795560192.405432358] [sensor_manager]: Semantic segmentation camera sensor attached.
+[sensor_manager-2] [INFO] [1795560192.406012698] [sensor_manager]: LiDAR sensor attached.
+[sensor_manager-2] [INFO] [1795560192.406460135] [sensor_manager]: Radar sensor attached.
+[sensor_manager-2] [INFO] [1795560192.406928622] [sensor_manager]: GNSS sensor attached.
+[sensor_manager-2] [INFO] [1795560192.407424570] [sensor_manager]: IMU sensor attached.
+[sensor_manager-2] [INFO] [1795560192.432213620] [sensor_manager]: Ground truth enabled.
+[ros2-1] [INFO] [1795560192.465687799] [rosbag2_recorder]: Subscribed to topic '/ground_truth/collision'
+[ros2-1] [INFO] [1795560192.466648268] [rosbag2_recorder]: Subscribed to topic '/ground_truth/objects'
+[ros2-1] [INFO] [1795560192.466983887] [rosbag2_recorder]: Subscribed to topic '/ground_truth/ego'
+[ros2-1] [INFO] [1795560192.467294408] [rosbag2_recorder]: Subscribed to topic '/ground_truth/traffic_light'
+[ros2-1] [INFO] [1795560192.467305874] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[sensor_manager-2] [INFO] [1795560192.921895970] [sensor_manager]: Spawned 138 traffic actors (seed 818).
+[sensor_manager-2] [INFO] [1795560192.923257121] [sensor_manager]: Lock step on: ticks wait for /control/vehicle_cmd (timeout 2.0 s).
+[sensor_manager-2] [INFO] [1795560192.923549599] [sensor_manager]: sensor_manager ready
+[fusion_node-6] [WARN] [1795560195.560288077] [fusion_node]: no sweep at 6.269; using 6.219
+[planner_node-8] [INFO] [1795560197.737132746] [planner_node]: route: 263 nodes, 262 expanded (first pose)
+[fusion_node-6] [WARN] [1795560200.604379881] [fusion_node]: no sweep at 10.869; using 10.819
+[fusion_node-6] [WARN] [1795560205.650218388] [fusion_node]: no sweep at 15.669; using 15.619
+[fusion_node-6] [WARN] [1795560210.742861016] [fusion_node]: no sweep at 20.419; using 20.369
+[fusion_node-6] [WARN] [1795560215.774295276] [fusion_node]: no sweep at 25.019; using 24.969
+[fusion_node-6] [WARN] [1795560220.867486176] [fusion_node]: no sweep at 30.019; using 29.969
+[fusion_node-6] [WARN] [1795560225.869255125] [fusion_node]: no sweep at 34.869; using 34.819
+[fusion_node-6] [WARN] [1795560230.889988293] [fusion_node]: no sweep at 39.569; using 39.519
+[fusion_node-6] [WARN] [1795560236.717614645] [fusion_node]: no sweep at 44.619; using 44.569
+[fusion_node-6] [WARN] [1795560241.774638430] [fusion_node]: no sweep at 49.069; using 49.019
+[fusion_node-6] [WARN] [1795560246.803496960] [fusion_node]: no sweep at 53.619; using 53.569
+[fusion_node-6] [WARN] [1795560251.805313640] [fusion_node]: no sweep at 57.819; using 57.769
+[fusion_node-6] [WARN] [1795560257.151917774] [fusion_node]: no sweep at 62.369; using 62.319
+[fusion_node-6] [WARN] [1795560262.193937668] [fusion_node]: no sweep at 66.969; using 66.919
+[fusion_node-6] [WARN] [1795560267.501703176] [fusion_node]: no sweep at 71.469; using 71.419
+[fusion_node-6] [WARN] [1795560272.589316173] [fusion_node]: no sweep at 75.569; using 75.519
+[fusion_node-6] [WARN] [1795560277.690205711] [fusion_node]: no sweep at 79.869; using 79.819
+[fusion_node-6] [WARN] [1795560282.756498529] [fusion_node]: no sweep at 83.919; using 83.869
+[fusion_node-6] [WARN] [1795560287.805912548] [fusion_node]: no sweep at 88.269; using 88.219
+[fusion_node-6] [WARN] [1795560292.958666919] [fusion_node]: no sweep at 92.169; using 92.119
+[fusion_node-6] [WARN] [1795560297.995725745] [fusion_node]: no sweep at 96.169; using 96.119
+[fusion_node-6] [WARN] [1795560303.028972939] [fusion_node]: no sweep at 100.169; using 100.119
+[fusion_node-6] [WARN] [1795560308.056616468] [fusion_node]: no sweep at 105.169; using 105.119
+[fusion_node-6] [WARN] [1795560313.063426511] [fusion_node]: no sweep at 109.469; using 109.419
+[fusion_node-6] [WARN] [1795560318.100050366] [fusion_node]: no sweep at 113.869; using 113.819
+[fusion_node-6] [WARN] [1795560323.123790581] [fusion_node]: no sweep at 117.669; using 117.619
+[fusion_node-6] [WARN] [1795560328.163779090] [fusion_node]: no sweep at 121.819; using 121.769
+[fusion_node-6] [WARN] [1795560333.183322117] [fusion_node]: no sweep at 125.769; using 125.719
+[fusion_node-6] [WARN] [1795560338.187310583] [fusion_node]: no sweep at 129.269; using 129.219
+[fusion_node-6] [WARN] [1795560343.215791759] [fusion_node]: no sweep at 132.919; using 132.869
+[fusion_node-6] [WARN] [1795560348.248244966] [fusion_node]: no sweep at 136.219; using 136.169
+[fusion_node-6] [WARN] [1795560353.271778375] [fusion_node]: no sweep at 139.219; using 139.169
+[fusion_node-6] [WARN] [1795560358.319738330] [fusion_node]: no sweep at 142.219; using 142.169
+[fusion_node-6] [WARN] [1795560363.411737704] [fusion_node]: no sweep at 145.219; using 145.169
+[fusion_node-6] [WARN] [1795560368.458500370] [fusion_node]: no sweep at 148.419; using 148.369
+[fusion_node-6] [WARN] [1795560373.459440533] [fusion_node]: no sweep at 151.819; using 151.769
+[fusion_node-6] [WARN] [1795560378.496209942] [fusion_node]: no sweep at 155.019; using 154.969
+[fusion_node-6] [WARN] [1795560383.503903522] [fusion_node]: no sweep at 158.319; using 158.269
+[fusion_node-6] [WARN] [1795560388.515140822] [fusion_node]: no sweep at 161.519; using 161.469
+[fusion_node-6] [WARN] [1795560393.640160378] [fusion_node]: no sweep at 164.819; using 164.769
+[fusion_node-6] [WARN] [1795560398.701818434] [fusion_node]: no sweep at 169.019; using 168.969
+[fusion_node-6] [WARN] [1795560403.708294111] [fusion_node]: no sweep at 172.869; using 172.819
+[fusion_node-6] [WARN] [1795560408.853233749] [fusion_node]: no sweep at 176.569; using 176.519
+[fusion_node-6] [WARN] [1795560413.865353680] [fusion_node]: no sweep at 180.869; using 180.819
+[fusion_node-6] [WARN] [1795560418.890659091] [fusion_node]: no sweep at 185.719; using 185.669
+[fusion_node-6] [WARN] [1795560423.893567162] [fusion_node]: no sweep at 190.519; using 190.469
+[fusion_node-6] [WARN] [1795560428.902514671] [fusion_node]: no sweep at 195.169; using 195.119
+[fusion_node-6] [WARN] [1795560433.927605221] [fusion_node]: no sweep at 199.969; using 199.919
+[fusion_node-6] [WARN] [1795560438.973120129] [fusion_node]: no sweep at 204.819; using 204.769
+[fusion_node-6] [WARN] [1795560443.990372658] [fusion_node]: no sweep at 209.069; using 209.019
+[fusion_node-6] [WARN] [1795560449.000876548] [fusion_node]: no sweep at 213.169; using 213.119
+[fusion_node-6] [WARN] [1795560454.016188262] [fusion_node]: no sweep at 217.769; using 217.719
+[fusion_node-6] [WARN] [1795560459.039189012] [fusion_node]: no sweep at 222.719; using 222.669
+[fusion_node-6] [WARN] [1795560464.079079831] [fusion_node]: no sweep at 227.869; using 227.819
+[fusion_node-6] [WARN] [1795560469.096946507] [fusion_node]: no sweep at 233.069; using 233.019
+[fusion_node-6] [WARN] [1795560474.106553427] [fusion_node]: no sweep at 238.219; using 238.169
+[fusion_node-6] [WARN] [1795560479.154583247] [fusion_node]: no sweep at 243.169; using 243.119
+[fusion_node-6] [WARN] [1795560484.180491543] [fusion_node]: no sweep at 248.169; using 248.119
+[fusion_node-6] [WARN] [1795560489.181562073] [fusion_node]: no sweep at 253.069; using 253.019
+[fusion_node-6] [WARN] [1795560494.186162686] [fusion_node]: no sweep at 257.669; using 257.619
+[fusion_node-6] [WARN] [1795560499.226271018] [fusion_node]: no sweep at 261.869; using 261.819
+[fusion_node-6] [WARN] [1795560504.262314869] [fusion_node]: no sweep at 266.419; using 266.369
+[fusion_node-6] [WARN] [1795560509.283607683] [fusion_node]: no sweep at 271.519; using 271.469
+[fusion_node-6] [WARN] [1795560514.290243463] [fusion_node]: no sweep at 276.569; using 276.519
+[fusion_node-6] [WARN] [1795560519.318552373] [fusion_node]: no sweep at 281.369; using 281.319
+[fusion_node-6] [WARN] [1795560524.335167365] [fusion_node]: no sweep at 285.969; using 285.919
+[fusion_node-6] [WARN] [1795560529.360543322] [fusion_node]: no sweep at 290.719; using 290.669
+[fusion_node-6] [WARN] [1795560534.399140923] [fusion_node]: no sweep at 295.369; using 295.319
+[fusion_node-6] [WARN] [1795560539.430485233] [fusion_node]: no sweep at 300.069; using 300.019
+[fusion_node-6] [WARN] [1795560544.474282723] [fusion_node]: no sweep at 304.819; using 304.769
+[sensor_manager-2] [INFO] [1795560545.547888804] [sensor_manager]: 300.0 s of simulated time done; shutting down.
+[sensor_manager-2] [INFO] [1795560545.548244235] [sensor_manager]: Lock step: 0 timeouts in 6000 ticks
+[sensor_manager-2] [INFO] [1795560545.548501536] [sensor_manager]: destroying 147 actors
+[sensor_manager-2] terminate called after throwing an instance of 'std::runtime_error'
+[sensor_manager-2]   what():  trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+[ERROR] [sensor_manager-2]: process has died [pid 20926, exit code -6, cmd '/root/enpm818z_ws/install/ads_pipeline/lib/ads_pipeline/sensor_manager --ros-args --params-file /root/enpm818z_ws/src/GP1_Team1/ads_pipeline/config/carla_config.yaml --params-file /tmp/launch_params_k8v76381'].
+[INFO] [controller_node-10]: sending signal 'SIGINT' to process[controller_node-10]
+[INFO] [behavior_node-9]: sending signal 'SIGINT' to process[behavior_node-9]
+[INFO] [planner_node-8]: sending signal 'SIGINT' to process[planner_node-8]
+[INFO] [tracker_node-7]: sending signal 'SIGINT' to process[tracker_node-7]
+[INFO] [fusion_node-6]: sending signal 'SIGINT' to process[fusion_node-6]
+[INFO] [localization_node-5]: sending signal 'SIGINT' to process[localization_node-5]
+[INFO] [gnss_outage-4]: sending signal 'SIGINT' to process[gnss_outage-4]
+[INFO] [detector_node-3]: sending signal 'SIGINT' to process[detector_node-3]
+[INFO] [ros2-1]: sending signal 'SIGINT' to process[ros2-1]
+[ros2-1] [INFO] [1795560545.722553698] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[ros2-1] [INFO] [1795560545.727350522] [rosbag2_recorder]: Event publisher thread: Exiting
+[ros2-1] [INFO] [1795560545.727531574] [rosbag2_recorder]: Recording stopped
+[INFO] [behavior_node-9]: process has finished cleanly [pid 20940]
+[INFO] [localization_node-5]: process has finished cleanly [pid 20932]
+[INFO] [controller_node-10]: process has finished cleanly [pid 20942]
+[INFO] [tracker_node-7]: process has finished cleanly [pid 20936]
+[INFO] [planner_node-8]: process has finished cleanly [pid 20938]
+[INFO] [gnss_outage-4]: process has finished cleanly [pid 20930]
+[INFO] [fusion_node-6]: process has finished cleanly [pid 20934]
+[INFO] [ros2-1]: process has finished cleanly [pid 20924]
+[INFO] [detector_node-3]: process has finished cleanly [pid 20928]
