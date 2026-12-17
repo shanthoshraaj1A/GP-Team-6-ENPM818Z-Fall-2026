@@ -1,0 +1,23 @@
+detector (box of the class within 5 deg of the bearing) and tracker (track within 2.5 m)
+hits on real objects in view (40 m, 110 deg camera), scored drive: hits of sightings
+rain_baseline:
+  vehicle: 0-10 m: box 9/42 (21 %), track 32/42 (76 %); 10-20 m: box 25/67 (37 %), track 44/67 (66 %); 20-40 m: box 418/611 (68 %), track 207/611 (34 %)
+  pedestrian: 0-10 m: box 0/32 (0 %), track 8/32 (25 %); 10-20 m: box 39/77 (51 %), track 73/77 (95 %); 20-40 m: box 20/159 (13 %), track 15/159 (9 %)
+rain_1:
+  vehicle: 0-10 m: box 12/45 (27 %), track 29/45 (64 %); 10-20 m: box 15/67 (22 %), track 27/67 (40 %); 20-40 m: box 263/607 (43 %), track 140/607 (23 %)
+  pedestrian: 0-10 m: box 0/33 (0 %), track 9/33 (27 %); 10-20 m: box 33/77 (43 %), track 63/77 (82 %); 20-40 m: box 23/153 (15 %), track 21/153 (14 %)
+rain_2:
+  vehicle: 0-10 m: box 9/41 (22 %), track 7/41 (17 %); 10-20 m: box 17/69 (25 %), track 8/69 (12 %); 20-40 m: box 268/610 (44 %), track 13/610 (2 %)
+  pedestrian: 0-10 m: box 0/33 (0 %), track 0/33 (0 %); 10-20 m: box 34/76 (45 %), track 10/76 (13 %); 20-40 m: box 21/160 (13 %), track 0/160 (0 %)
+crossing_1:
+  vehicle: 0-10 m: box 2/8 (25 %), track 3/8 (38 %); 10-20 m: box 11/18 (61 %), track 0/18 (0 %); 20-40 m: box 48/127 (38 %), track 1/127 (1 %)
+  pedestrian: 0-10 m: box 22/78 (28 %), track 16/78 (21 %); 10-20 m: box 4/26 (15 %), track 0/26 (0 %); 20-40 m: box 3/103 (3 %), track 0/103 (0 %)
+crossing_2:
+  vehicle: 0-10 m: box 1/9 (11 %), track 1/9 (11 %); 10-20 m: box 10/16 (62 %), track 9/16 (56 %); 20-40 m: box 39/128 (30 %), track 9/128 (7 %)
+  pedestrian: 0-10 m: box 22/83 (27 %), track 35/83 (42 %); 10-20 m: box 6/26 (23 %), track 1/26 (4 %); 20-40 m: box 2/102 (2 %), track 0/102 (0 %)
+intersection_1:
+  vehicle: 0-10 m: box 35/735 (5 %), track 31/735 (4 %); 10-20 m: box 79/1078 (7 %), track 38/1078 (4 %); 20-40 m: box 76/761 (10 %), track 6/761 (1 %)
+  pedestrian: 0-10 m: box 78/410 (19 %), track 93/410 (23 %); 10-20 m: box 71/90 (79 %), track 29/90 (32 %); 20-40 m: box 19/324 (6 %), track 3/324 (1 %)
+intersection_2:
+  vehicle: 0-10 m: box 27/732 (4 %), track 62/732 (8 %); 10-20 m: box 114/1092 (10 %), track 47/1092 (4 %); 20-40 m: box 84/765 (11 %), track 35/765 (5 %)
+  pedestrian: 0-10 m: box 76/415 (18 %), track 197/415 (47 %); 10-20 m: box 77/87 (89 %), track 54/87 (62 %); 20-40 m: box 13/324 (4 %), track 0/324 (0 %)

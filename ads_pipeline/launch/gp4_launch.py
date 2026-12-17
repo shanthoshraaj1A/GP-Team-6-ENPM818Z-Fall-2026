@@ -22,7 +22,10 @@ from launch_ros.parameter_descriptions import ParameterValue
 OUT_TOPICS = ['/planning/path', '/behavior/state', '/behavior/target_speed',
               '/control/vehicle_cmd', '/localization/pose', '/localization/odom',
               '/perception/tracks', '/ground_truth/ego', '/ground_truth/objects',
-              '/ground_truth/collision', '/ground_truth/traffic_light']
+              '/ground_truth/collision', '/ground_truth/traffic_light',
+              # Final Report: the failure analysis needs the detector's boxes
+              # and the fused objects, not only the tracks.
+              '/perception/detections', '/perception/fused_objects']
 
 
 def generate_launch_description():

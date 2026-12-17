@@ -1,0 +1,12 @@
+failure boundary: crossing_tta (one number of final_scenario_hard.py); a run fails on a pedestrian hit or a collision (evaluate_run)
+ 4.0 s  crossing_1           trigger at 30.2 m, 7.57 m/s; closest 3.92 m at 3.76 m/s; lowest within 15 m 0.00; stopped 4.5 m from the walker; pedestrian hits 0, collisions 0 -> ok
+ 4.0 s  crossing_2           trigger at 30.2 m, 7.57 m/s; closest 4.3 m at 3.55 m/s; lowest within 15 m 0.00; stopped 4.4 m from the walker; pedestrian hits 0, collisions 0 -> ok
+ 3.5 s  crossing_tta3p5      trigger at 26.2 m, 7.57 m/s; closest 1.95 m at 3.05 m/s; lowest within 15 m 0.00; stopped 2.4 m from the walker; pedestrian hits 1, collisions 1 -> FAIL
+ 3.5 s  crossing_tta3p5_2    trigger at 26.4 m, 7.57 m/s; closest 4.83 m at 4.49 m/s; lowest within 15 m 0.00; stopped 6.3 m from the walker; pedestrian hits 0, collisions 0 -> ok
+ 3.0 s  crossing_tta3        trigger at 22.6 m, 7.57 m/s; closest 1.05 m at 6.66 m/s; lowest within 15 m 6.30; stopped no; pedestrian hits 1, collisions 1 -> FAIL
+ 3.0 s  crossing_tta3_2      trigger at 22.4 m, 7.57 m/s; closest 3.47 m at 0.0 m/s; lowest within 15 m 0.00; stopped 3.6 m from the walker; pedestrian hits 0, collisions 0 -> ok
+ 2.5 s  crossing_tta2p5      trigger at 18.5 m, 7.44 m/s; closest 1.71 m at 7.44 m/s; lowest within 15 m 7.44; stopped no; pedestrian hits 0, collisions 0 -> ok
+ 2.0 s  crossing_tta2        trigger at 15.1 m, 7.57 m/s; closest 2.23 m at 7.57 m/s; lowest within 15 m 7.56; stopped no; pedestrian hits 0, collisions 0 -> ok
+last value that worked: 4.0; first value that failed: 3.5
+values below the first failure with no hit: 2.5, 2.0 (see the lowest speed within 15 m: did the car slow down at all?)
+first failing value 3.5: failed in 1 of 2 runs

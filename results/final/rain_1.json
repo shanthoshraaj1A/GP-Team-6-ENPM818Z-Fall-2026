@@ -1,0 +1,29 @@
+{
+ "scenario": "rain",
+ "events": [
+  {
+   "sim_t": 3.151,
+   "what": "weather set",
+   "cloudiness": 100.0,
+   "precipitation": 100.0,
+   "precipitation_deposits": 100.0,
+   "wetness": 100.0,
+   "wind_intensity": 100.0,
+   "fog_density": 40.0,
+   "fog_distance": 5.0,
+   "sun_altitude_angle": 20.0
+  }
+ ],
+ "actors": {},
+ "weather": {
+  "cloudiness": 100.0,
+  "precipitation": 100.0,
+  "precipitation_deposits": 100.0,
+  "wetness": 100.0,
+  "wind_intensity": 100.0,
+  "fog_density": 40.0,
+  "fog_distance": 5.0,
+  "sun_altitude_angle": 20.0
+ },
+ "last_sim_t": 155.942
+}

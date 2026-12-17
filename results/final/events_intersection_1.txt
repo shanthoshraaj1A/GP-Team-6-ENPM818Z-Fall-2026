@@ -1,0 +1,47 @@
+run intersection_1 (scenario intersection); sim time = the scenario log clock
+first tick 2.69 s; scored drive ends 69.34 s (arrived after 66.65 s)
+  log    5.34 s  car spawned name red_light_runner, id 344, spawn 203, moved_back_m 6.0
+  log    5.34 s  walker spawned name ped_1, id 345, moved_along_m 0.0, from_map [150.0, -27.0], to_map [162.0, -27.0]
+  log    5.34 s  walker spawned name ped_2, id 346, moved_along_m 1.5, from_map [150.0, -30.5], to_map [162.0, -30.5]
+[red_light_runner] (CARLA id 344)
+    37.99 s  red-light runner released: car 3.89 m/s, 75.9 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+  in view (40 m, camera): first at 42.04 s, 54 ticks
+  detector box: first at 42.34 s; in view with one: 30 of 54 (56 %)
+  fused object: first at 43.29 s; in view with one: 17 of 54 (31 %)
+  track: first at 43.44 s; in view with one: 15 of 54 (28 %)
+  first EMERGENCY_STOP after it started: 39.54 s (+1.55 s), car 6.70 m/s, 65.7 m from it
+  first brake after it started: 39.54 s (+1.55 s), brake 1.00
+  behavior from 1 s before to 8 s after: 36.99 LANE_FOLLOW (8.0), 39.54 EMERGENCY_STOP (0.0), 40.09 LANE_FOLLOW (8.0)
+  car stopped at 47.64 s, 17.8 m from it (-16.6 m ahead, +6.5 m left of the car)
+  closest 9.07 m at 45.79 s, car 6.24 m/s; lowest speed within 15 m: 5.01 m/s
+  car nearest its crossing point (156.5, -2.3): 44.59 s (1.0 m), 5.06 m/s
+[ped_1] (CARLA id 345)
+    45.34 s  walker triggered: car 5.49 m/s, 22.1 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+    45.39 s  walker starts to cross: car 5.56 m/s, 21.8 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+  in view (40 m, camera): first at 39.69 s, 309 ticks
+  detector box: first at 43.84 s; in view with one: 109 of 309 (35 %)
+  fused object: first at 43.84 s; in view with one: 122 of 309 (39 %)
+  track: first at 43.94 s; in view with one: 111 of 309 (36 %)
+  first OBSTACLE_AVOIDANCE after it started: 46.39 s (+1.00 s), car 7.11 m/s, 15.3 m from it
+  first brake after it started: 46.39 s (+1.00 s), brake 1.00
+  behavior from 1 s before to 8 s after: 44.39 LANE_FOLLOW (8.0), 46.39 OBSTACLE_AVOIDANCE (3.0), 46.44 LANE_FOLLOW (8.0), 46.49 OBSTACLE_AVOIDANCE (3.0), 46.54 LANE_FOLLOW (8.0), 46.69 EMERGENCY_STOP (0.0), 46.79 OBSTACLE_AVOIDANCE (3.0), 46.84 LANE_FOLLOW (8.0), 46.89 OBSTACLE_AVOIDANCE (3.0), 46.99 LANE_FOLLOW (8.0), 47.04 EMERGENCY_STOP (0.0), 47.74 STOP (8.0), 49.14 EMERGENCY_STOP (0.0), 49.19 STOP (8.0), 49.24 EMERGENCY_STOP (0.0), 49.99 STOP (7.8), 50.04 EMERGENCY_STOP (0.0), 50.14 STOP (7.8), 50.19 EMERGENCY_STOP (0.0), 50.24 STOP (7.8), 50.29 EMERGENCY_STOP (0.0), 50.34 STOP (7.8), 50.44 EMERGENCY_STOP (0.0), 50.54 STOP (7.8), 50.59 EMERGENCY_STOP (0.0), 50.64 STOP (7.8), 50.84 EMERGENCY_STOP (0.0), 50.94 STOP (7.8), 51.14 EMERGENCY_STOP (0.0), 51.19 STOP (7.8), 51.24 EMERGENCY_STOP (0.0), 51.29 STOP (7.8), 51.49 EMERGENCY_STOP (0.0), 51.99 STOP (7.8), 52.04 EMERGENCY_STOP (0.0), 52.59 STOP (7.8), 52.69 EMERGENCY_STOP (0.0)
+  car stopped at 47.64 s, 8.6 m from it (8.6 m ahead, -1.1 m left of the car)
+  closest 4.62 m at 57.19 s, car 0.09 m/s; lowest speed within 15 m: 0.00 m/s
+  car nearest its crossing point (154.0, -27.0): 68.34 s (0.2 m), 3.99 m/s
+[ped_2] (CARLA id 346)
+    45.54 s  walker triggered: car 5.79 m/s, 24.4 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+    46.54 s  walker starts to cross: car 7.05 m/s, 17.9 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+  in view (40 m, camera): first at 43.79 s, 306 ticks
+  detector box: first at 43.84 s; in view with one: 59 of 306 (19 %)
+  fused object: first at 45.69 s; in view with one: 19 of 306 (6 %)
+  track: first at 45.84 s; in view with one: 14 of 306 (5 %)
+  first EMERGENCY_STOP after it started: 46.69 s (+0.15 s), car 6.99 m/s, 16.8 m from it
+  first brake after it started: 46.69 s (+0.15 s), brake 1.00
+  behavior from 1 s before to 8 s after: 45.54 LANE_FOLLOW (8.0), 46.39 OBSTACLE_AVOIDANCE (3.0), 46.44 LANE_FOLLOW (8.0), 46.49 OBSTACLE_AVOIDANCE (3.0), 46.54 LANE_FOLLOW (8.0), 46.69 EMERGENCY_STOP (0.0), 46.79 OBSTACLE_AVOIDANCE (3.0), 46.84 LANE_FOLLOW (8.0), 46.89 OBSTACLE_AVOIDANCE (3.0), 46.99 LANE_FOLLOW (8.0), 47.04 EMERGENCY_STOP (0.0), 47.74 STOP (8.0), 49.14 EMERGENCY_STOP (0.0), 49.19 STOP (8.0), 49.24 EMERGENCY_STOP (0.0), 49.99 STOP (7.8), 50.04 EMERGENCY_STOP (0.0), 50.14 STOP (7.8), 50.19 EMERGENCY_STOP (0.0), 50.24 STOP (7.8), 50.29 EMERGENCY_STOP (0.0), 50.34 STOP (7.8), 50.44 EMERGENCY_STOP (0.0), 50.54 STOP (7.8), 50.59 EMERGENCY_STOP (0.0), 50.64 STOP (7.8), 50.84 EMERGENCY_STOP (0.0), 50.94 STOP (7.8), 51.14 EMERGENCY_STOP (0.0), 51.19 STOP (7.8), 51.24 EMERGENCY_STOP (0.0), 51.29 STOP (7.8), 51.49 EMERGENCY_STOP (0.0), 51.99 STOP (7.8), 52.04 EMERGENCY_STOP (0.0), 52.59 STOP (7.8), 52.69 EMERGENCY_STOP (0.0), 53.44 STOP (7.8), 53.49 EMERGENCY_STOP (0.0), 53.54 STOP (7.8), 53.59 EMERGENCY_STOP (0.0), 53.64 STOP (7.8), 53.69 EMERGENCY_STOP (0.0), 53.74 STOP (7.8), 53.79 EMERGENCY_STOP (0.0), 53.84 STOP (7.8), 53.89 EMERGENCY_STOP (0.0), 53.99 STOP (7.8), 54.09 EMERGENCY_STOP (0.0), 54.14 STOP (7.8), 54.29 EMERGENCY_STOP (0.0), 54.34 STOP (7.8), 54.39 EMERGENCY_STOP (0.0), 54.44 STOP (7.8), 54.49 EMERGENCY_STOP (0.0)
+  car stopped at 47.64 s, 12.3 m from it (12.1 m ahead, -2.5 m left of the car)
+  closest 9.12 m at 59.04 s, car 0.58 m/s; lowest speed within 15 m: 0.00 m/s
+  car nearest its crossing point (154.0, -29.0): 68.79 s (0.2 m), 4.35 m/s
+collisions (CARLA sensor, scored drive): 0
+time in each behavior state (scored drive): EMERGENCY_STOP 23.60 s, LANE_FOLLOW 33.20 s, OBSTACLE_AVOIDANCE 0.25 s, STOP 9.75 s
+time stopped (below 0.1 m/s): 26.60 s
+per message (scored drive): 0.58 boxes, 0.29 fused objects, 0.24 tracks

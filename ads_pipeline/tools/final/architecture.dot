@@ -1,0 +1,44 @@
+// Final Report: the pipeline as it ran (gp4_launch.py, EKF pose), from each
+// node's create_publisher / create_subscription calls.
+//   dot -Tpng -Gdpi=300 tools/final/architecture.dot -o ../results/final/fig_architecture.png
+digraph pipeline {
+  rankdir=TB; nodesep=0.3; ranksep=0.42; newrank=true;
+  node [shape=box, style="rounded,filled", fillcolor="#f2f2f2", color="#8c8c8c",
+        fontname="Helvetica", fontsize=15, margin="0.10,0.05"];
+  edge [fontname="Helvetica", fontsize=12, color="#666666", fontcolor="#333333", arrowsize=0.6];
+
+  carla [label="CARLA 0.9.16\nTown01, 20 Hz", fillcolor="#ffffff", shape=box3d];
+  sm [label="sensor_manager\n(lock step, ground truth)"];
+  det [label="detector_node\nYOLOv8s, conf 0.5"];
+  gnss [label="gnss_outage"];
+  loc [label="localization_node\nEKF"];
+  fus [label="fusion_node\ncamera + LiDAR"];
+  trk [label="tracker_node"];
+  plan [label="planner_node\nA*, 2 triggers"];
+  beh [label="behavior_node\nbehavior tree"];
+  ctl [label="controller_node\nPure Pursuit + PID"];
+
+  { rank=same; plan; beh; }
+  { rank=same; det; gnss; }
+  { rank=same; fus; loc; }
+  carla -> sm [label="sensors, actors", dir=both];
+  sm -> det [label="/carla/camera/rgb/image"];
+  sm -> gnss [label="/carla/gnss/fix"];
+  gnss -> loc [label="/gnss/fix_used"];
+  sm -> loc [label="/carla/imu/data"];
+  det -> fus [label="/perception/detections"];
+  sm -> fus [label="/carla/lidar/points"];
+  loc -> fus [label="/localization/pose"];
+  fus -> trk [label="/perception/fused_objects"];
+  trk -> plan [label="/perception/tracks"];
+  trk -> beh [label="/perception/tracks"];
+  loc -> plan [label="/localization/pose"];
+  plan -> beh [label="/planning/path"];
+  plan -> ctl [label="/planning/path"];
+  sm -> beh [label="/ground_truth/traffic_light,\n/carla/lidar/points"];
+  loc -> beh [label="/localization/pose, odom"];
+  beh -> ctl [label="/behavior/target_speed"];
+  loc -> ctl [label="/localization/pose, odom"];
+  sm -> ctl [label="/carla/speedometer,\n/carla/imu/data"];
+  ctl -> sm [label="/control/vehicle_cmd\n(the lock step waits for it)", color="#f47230", fontcolor="#c05010"];
+}

@@ -1,0 +1,7 @@
+scenario: crossing
+scored drive: 2.7 s to 29.5 s
+    16.79 s  walker triggered  crossing_ped
+    16.84 s  walker starts to cross  crossing_ped
+    26.94 s  walker reached the far side  crossing_ped
+perception: 20 of 360 object sightings (within 40 m, in the camera view) had a track within 2.5 m: 5.6 %
+crossing_ped (id 344): closest 3.92 m at 23.64 s, your car at 3.76 m/s; lowest speed while within 15 m: 0.00 m/s

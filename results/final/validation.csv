@@ -1,0 +1,14 @@
+run,metrics_match,scenario_report_match,log_match,frames,ticks,timeouts,peak_elapsed_s,post_max_cte_m,has_boxes,boxes_no_fusion,collision_messages,detector_shutdown_exception
+crossing_1,True,True,True,537,2000,0,0.0,0.32234380154055464,160,115,,True
+crossing_2,True,True,True,543,2000,0,0.0,0.32234380154055464,153,75,,True
+intersection_1,True,True,True,1334,3000,0,0.0,0.4913101727413602,450,225,,True
+intersection_2,True,True,True,1333,3000,0,0.0,0.5553499650092782,463,49,,True
+rain_baseline,True,True,baseline,1362,3000,0,0.0,0.42159966437816565,554,54,,True
+rain_1,True,True,True,1362,3000,0,0.0,0.36025077208689504,407,19,,True
+rain_2,True,True,True,1362,3000,0,0.0,0.36028713837051957,415,321,,True
+crossing_tta3p5,True,True,True,537,2000,0,0.0,0.3223093277043874,152,78,21.325 walker.pedestrian.0022 | 21.375 walker.pedestrian.0022 | 21.675 walker.pedestrian.0022 | 22.375 walker.pedestrian.0022 | 22.425 walker.pedestrian.0022 | 22.475 walker.pedestrian.0022 | 22.525 walker.pedestrian.0022 | 22.575 walker.pedestrian.0022 | 22.625 walker.pedestrian.0022 | 22.675 walker.pedestrian.0022 | 22.725 walker.pedestrian.0022 | 22.775 walker.pedestrian.0022 | 22.825 walker.pedestrian.0022 | 22.875 walker.pedestrian.0022 | 22.925 walker.pedestrian.0022 | 23.025 walker.pedestrian.0022 | 23.075 walker.pedestrian.0022 | 23.125 walker.pedestrian.0022 | 23.425 walker.pedestrian.0022 | 23.475 walker.pedestrian.0022 | 23.525 walker.pedestrian.0022,True
+crossing_tta3p5_2,True,True,True,579,2000,0,0.0,0.3223441070143543,206,13,,True
+crossing_tta3,True,True,True,467,2000,0,0.0,0.38701854171589894,92,46,20.582 walker.pedestrian.0022 | 20.832 walker.pedestrian.0022 | 20.882 walker.pedestrian.0022 | 20.932 walker.pedestrian.0022,True
+crossing_tta3_2,True,True,True,577,2000,0,0.0,0.32231038196153555,202,10,,True
+crossing_tta2p5,True,True,True,473,2000,0,0.0,0.42641594129490923,98,9,,True
+crossing_tta2,True,True,True,462,2000,0,0.0,0.3839355678563167,92,6,,True

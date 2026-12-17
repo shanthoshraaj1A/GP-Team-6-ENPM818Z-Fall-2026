@@ -1,0 +1,106 @@
+lag = sim time when the message was recorded - the stamp of the frame it came from (s);
+scored drive only. fusion_node drops a detector message whose LiDAR sweep left its 2.0 s buffer.
+crossing_1:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (538 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (538 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (538 messages)
+  detector messages older than 2.0 s when published: 0 of 538 (0 %)
+  detector messages with boxes whose fused message is empty: 115 of 160 (72 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 538 detector messages (stamp minus its 3-decimal key: +0.271 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+crossing_2:
+  /perception/detections: median 0.03, 90 % 0.03, max 0.15 s (544 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (544 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (544 messages)
+  detector messages older than 2.0 s when published: 0 of 544 (0 %)
+  detector messages with boxes whose fused message is empty: 75 of 153 (49 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 544 detector messages (stamp minus its 3-decimal key: +0.245 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+crossing_tta2:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (463 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (463 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (463 messages)
+  detector messages older than 2.0 s when published: 0 of 463 (0 %)
+  detector messages with boxes whose fused message is empty: 6 of 92 (7 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 463 of 463 detector messages (stamp minus its 3-decimal key: -0.194 ms); "no sweep" warnings in the log (one per 5 s at most): 26
+crossing_tta2p5:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (474 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (474 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (474 messages)
+  detector messages older than 2.0 s when published: 0 of 474 (0 %)
+  detector messages with boxes whose fused message is empty: 9 of 98 (9 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 474 of 474 detector messages (stamp minus its 3-decimal key: -0.306 ms); "no sweep" warnings in the log (one per 5 s at most): 24
+crossing_tta3:
+  /perception/detections: median 0.03, 90 % 0.03, max 0.15 s (468 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (468 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (468 messages)
+  detector messages older than 2.0 s when published: 0 of 468 (0 %)
+  detector messages with boxes whose fused message is empty: 46 of 92 (50 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 468 detector messages (stamp minus its 3-decimal key: +0.276 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+crossing_tta3_2:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (578 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (578 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (578 messages)
+  detector messages older than 2.0 s when published: 0 of 578 (0 %)
+  detector messages with boxes whose fused message is empty: 10 of 202 (5 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 578 of 578 detector messages (stamp minus its 3-decimal key: -0.346 ms); "no sweep" warnings in the log (one per 5 s at most): 25
+crossing_tta3p5:
+  /perception/detections: median 0.03, 90 % 0.03, max 0.15 s (538 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (538 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (538 messages)
+  detector messages older than 2.0 s when published: 0 of 538 (0 %)
+  detector messages with boxes whose fused message is empty: 78 of 152 (51 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 538 detector messages (stamp minus its 3-decimal key: +0.203 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+crossing_tta3p5_2:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (580 messages)
+  /perception/fused_objects: median 0.03, 90 % 0.03, max 0.15 s (580 messages)
+  /perception/tracks: median 0.03, 90 % 0.03, max 0.15 s (580 messages)
+  detector messages older than 2.0 s when published: 0 of 580 (0 %)
+  detector messages with boxes whose fused message is empty: 13 of 206 (6 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 580 of 580 detector messages (stamp minus its 3-decimal key: -0.322 ms); "no sweep" warnings in the log (one per 5 s at most): 25
+intersection_1:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (1335 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (1335 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (1335 messages)
+  detector messages older than 2.0 s when published: 0 of 1335 (0 %)
+  detector messages with boxes whose fused message is empty: 226 of 451 (50 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 1335 detector messages (stamp minus its 3-decimal key: +0.118 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+intersection_2:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (1334 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (1334 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (1334 messages)
+  detector messages older than 2.0 s when published: 0 of 1334 (0 %)
+  detector messages with boxes whose fused message is empty: 50 of 464 (11 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 1334 of 1334 detector messages (stamp minus its 3-decimal key: -0.222 ms); "no sweep" warnings in the log (one per 5 s at most): 35
+rain_1:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  detector messages older than 2.0 s when published: 0 of 1363 (0 %)
+  detector messages with boxes whose fused message is empty: 19 of 407 (5 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 1363 of 1363 detector messages (stamp minus its 3-decimal key: -0.356 ms); "no sweep" warnings in the log (one per 5 s at most): 35
+rain_2:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  detector messages older than 2.0 s when published: 0 of 1363 (0 %)
+  detector messages with boxes whose fused message is empty: 321 of 415 (77 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 0 of 1363 detector messages (stamp minus its 3-decimal key: +0.028 ms); "no sweep" warnings in the log (one per 5 s at most): 0
+rain_baseline:
+  /perception/detections: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/fused_objects: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  /perception/tracks: median 0.02, 90 % 0.03, max 0.15 s (1363 messages)
+  detector messages older than 2.0 s when published: 0 of 1363 (0 %)
+  detector messages with boxes whose fused message is empty: 54 of 554 (10 %)
+  first detector message: 0.15 s old
+  fusion fallback to the previous sweep allowed in 1363 of 1363 detector messages (stamp minus its 3-decimal key: -0.411 ms); "no sweep" warnings in the log (one per 5 s at most): 33

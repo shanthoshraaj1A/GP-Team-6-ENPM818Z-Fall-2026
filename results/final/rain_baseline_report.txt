@@ -1,0 +1,3 @@
+scenario: (no events log)
+scored drive: 3.3 s to 71.4 s
+perception: 379 of 988 object sightings (within 40 m, in the camera view) had a track within 2.5 m: 38.4 %

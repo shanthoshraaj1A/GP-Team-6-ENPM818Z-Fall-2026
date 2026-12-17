@@ -1,0 +1,7 @@
+run rain_2 (scenario rain); sim time = the scenario log clock
+first tick 3.20 s; scored drive ends 71.25 s (arrived after 68.05 s)
+  log    3.45 s  weather set cloudiness 100.0, precipitation 100.0, precipitation_deposits 100.0, wetness 100.0, wind_intensity 100.0, fog_density 40.0, fog_distance 5.0, sun_altitude_angle 20.0
+collisions (CARLA sensor, scored drive): 0
+time in each behavior state (scored drive): LANE_FOLLOW 34.55 s, STOP 33.65 s
+time stopped (below 0.1 m/s): 26.30 s
+per message (scored drive): 0.34 boxes, 0.07 fused objects, 0.03 tracks

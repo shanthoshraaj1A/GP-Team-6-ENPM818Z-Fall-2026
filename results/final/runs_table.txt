@@ -1,0 +1,38 @@
+rain_baseline    baseline     completion 1.000  col 0 ped 0 red 0  cte 0.204/3.099 m  speed 3.06 m/s  replans 0  duration 68.05 s  tracked 38.4 % (379 of 988)  E-stop 0.30 s  stopped 26.60 s
+rain_1           rain         completion 1.000  col 0 ped 0 red 0  cte 0.201/3.099 m  speed 3.06 m/s  replans 0  duration 68.05 s  tracked 29.4 % (289 of 982)  E-stop 0.90 s  stopped 24.95 s
+rain_2           rain         completion 1.000  col 0 ped 0 red 0  cte 0.213/3.099 m  speed 3.06 m/s  replans 0  duration 68.05 s  tracked 3.8 % (38 of 989)  E-stop 0.00 s  stopped 26.30 s
+crossing_1       crossing     completion 1.000  col 0 ped 0 red 0  cte 0.312/2.954 m  speed 4.66 m/s  replans 0  duration 26.80 s  tracked 5.6 % (20 of 360)  E-stop 1.80 s  stopped 1.65 s
+    crossing_ped_closest_m: 3.92
+    crossing_ped_events: spawned 2.79, triggered 16.79, cross 16.84, side 26.94
+    crossing_ped_lowest_within_15m: 0.00
+    crossing_ped_stop_m: 4.5
+crossing_2       crossing     completion 1.000  col 0 ped 0 red 0  cte 0.313/2.954 m  speed 4.61 m/s  replans 0  duration 27.10 s  tracked 15.1 % (55 of 364)  E-stop 2.25 s  stopped 2.15 s
+    crossing_ped_closest_m: 4.3
+    crossing_ped_events: spawned 3.40, triggered 17.30, cross 17.34, side 27.45
+    crossing_ped_lowest_within_15m: 0.00
+    crossing_ped_stop_m: 4.4
+intersection_1   intersection completion 1.000  col 0 ped 0 red 0  cte 0.302/3.659 m  speed 2.53 m/s  replans 0  duration 66.65 s  tracked 5.9 % (200 of 3398)  E-stop 23.60 s  stopped 26.60 s
+    ped_1_closest_m: 4.62
+    ped_1_events: spawned 5.34, triggered 45.34, cross 45.39
+    ped_1_lowest_within_15m: 0.00
+    ped_1_stop_m: 8.6
+    ped_2_closest_m: 9.12
+    ped_2_events: spawned 5.34, triggered 45.54, cross 46.54
+    ped_2_lowest_within_15m: 0.00
+    ped_2_stop_m: 12.3
+    red_light_runner_closest_m: 9.07
+    red_light_runner_events: spawned 5.34, released 37.99
+    red_light_runner_lowest_within_15m: 5.01
+    red_light_runner_stop_m: 17.8
+intersection_2   intersection completion 1.000  col 0 ped 0 red 0  cte 0.369/3.659 m  speed 2.53 m/s  replans 0  duration 66.60 s  tracked 11.6 % (395 of 3415)  E-stop 25.70 s  stopped 27.60 s
+    ped_1_closest_m: 4.01
+    ped_1_events: spawned 5.44, triggered 45.14, cross 45.19
+    ped_1_lowest_within_15m: 0.00
+    ped_1_stop_m: 5.0
+    ped_2_closest_m: 8.53
+    ped_2_events: spawned 5.44, triggered 45.29, cross 46.29
+    ped_2_lowest_within_15m: 0.00
+    ped_2_stop_m: 8.5
+    red_light_runner_closest_m: 9.33
+    red_light_runner_events: spawned 5.44, released 37.79
+    red_light_runner_lowest_within_15m: 2.96

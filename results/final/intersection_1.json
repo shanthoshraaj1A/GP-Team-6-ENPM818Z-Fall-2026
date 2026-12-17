@@ -1,0 +1,90 @@
+{
+ "scenario": "intersection",
+ "events": [
+  {
+   "sim_t": 5.336,
+   "what": "car spawned",
+   "name": "red_light_runner",
+   "id": 344,
+   "spawn": 203,
+   "moved_back_m": 6.0
+  },
+  {
+   "sim_t": 5.336,
+   "what": "walker spawned",
+   "name": "ped_1",
+   "id": 345,
+   "moved_along_m": 0.0,
+   "from_map": [
+    150.0,
+    -27.0
+   ],
+   "to_map": [
+    162.0,
+    -27.0
+   ]
+  },
+  {
+   "sim_t": 5.336,
+   "what": "walker spawned",
+   "name": "ped_2",
+   "id": 346,
+   "moved_along_m": 1.5,
+   "from_map": [
+    150.0,
+    -30.5
+   ],
+   "to_map": [
+    162.0,
+    -30.5
+   ]
+  },
+  {
+   "sim_t": 37.986,
+   "what": "red-light runner released",
+   "name": "red_light_runner",
+   "ego_to_junction_m": 30.5,
+   "ego_speed": 3.89
+  },
+  {
+   "sim_t": 45.336,
+   "what": "walker triggered",
+   "name": "ped_1",
+   "ego_to_crossing_m": 21.7,
+   "ego_speed": 5.49
+  },
+  {
+   "sim_t": 45.386,
+   "what": "walker starts to cross",
+   "name": "ped_1"
+  },
+  {
+   "sim_t": 45.536,
+   "what": "walker triggered",
+   "name": "ped_2",
+   "ego_to_crossing_m": 22.6,
+   "ego_speed": 5.79
+  },
+  {
+   "sim_t": 46.536,
+   "what": "walker starts to cross",
+   "name": "ped_2"
+  }
+ ],
+ "actors": {
+  "red_light_runner": 344,
+  "ped_1": 345,
+  "ped_2": 346
+ },
+ "weather": {
+  "cloudiness": 60.0,
+  "precipitation": 40.0,
+  "precipitation_deposits": 40.0,
+  "wetness": 80.0,
+  "wind_intensity": 30.0,
+  "fog_density": 5.0,
+  "fog_distance": 0.75,
+  "sun_altitude_angle": 20.0
+ },
+ "last_sim_t": 155.288
+}

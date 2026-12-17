@@ -1,0 +1,6 @@
+run rain_baseline (scenario baseline); sim time = the scenario log clock
+first tick 3.32 s; scored drive ends 71.37 s (arrived after 68.05 s)
+collisions (CARLA sensor, scored drive): 0
+time in each behavior state (scored drive): EMERGENCY_STOP 0.30 s, LANE_FOLLOW 34.45 s, STOP 33.45 s
+time stopped (below 0.1 m/s): 26.60 s
+per message (scored drive): 0.51 boxes, 0.42 fused objects, 0.36 tracks

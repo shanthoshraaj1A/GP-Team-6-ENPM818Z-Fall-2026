@@ -1,0 +1,217 @@
+bag /root/final_data/crossing_tta3p5; sim time = the scenario log clock; first tick at 3.58 s
+--- sim 18.08 s (14.50 s from the first tick)
+CARLA: our car x 258.23 y -55.55 yaw -3.119, speed 7.57 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   26.1 ahead   -4.7 left (bearing -10.1 deg) speed  nan  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 18.08 s
+  box vehicle    score 0.74  bearing +51.3 deg  162 x 55 px
+fusion: 1 object(s), message at sim 18.08 s
+  fused vehicle      14.3 ahead  +13.3 left  size 0.0 x 0.0 m
+tracker: 1 track(s) within 30 m, message at sim 18.08 s
+  track    3 vehicle      13.5 ahead  +14.3 left  speed 2.38
+localization: EKF pose -0.10 m ahead, -0.30 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.008
+--- sim 18.33 s (14.75 s from the first tick)
+CARLA: our car x 256.34 y -55.60 yaw -3.112, speed 7.57 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   24.2 ahead   -4.8 left (bearing -11.2 deg) speed 0.18  size 0.4 x 0.4 m [crossing_ped]
+detector: 0 box(es), message at sim 18.33 s
+fusion: 0 object(s), message at sim 18.33 s
+tracker: 0 track(s) within 30 m, message at sim 18.33 s
+localization: EKF pose -0.38 m ahead, -0.42 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.012
+--- sim 18.58 s (15.00 s from the first tick)
+CARLA: our car x 254.44 y -55.66 yaw -3.108, speed 7.57 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   22.3 ahead   -4.7 left (bearing -12.0 deg) speed 0.62  size 0.4 x 0.4 m [crossing_ped]
+detector: 0 box(es), message at sim 18.58 s
+fusion: 0 object(s), message at sim 18.58 s
+tracker: 0 track(s) within 30 m, message at sim 18.58 s
+localization: EKF pose -0.03 m ahead, -0.38 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer +0.001
+--- sim 18.83 s (15.25 s from the first tick)
+CARLA: our car x 252.55 y -55.73 yaw -3.110, speed 7.57 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   20.4 ahead   -4.4 left (bearing -12.2 deg) speed 1.05  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 18.83 s
+  box pedestrian score 0.55  bearing -12.6 deg  20 x 35 px
+fusion: 0 object(s), message at sim 18.83 s
+tracker: 0 track(s) within 30 m, message at sim 18.83 s
+localization: EKF pose +0.39 m ahead, -0.30 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer -0.009
+--- sim 19.08 s (15.50 s from the first tick)
+CARLA: our car x 250.66 y -55.77 yaw -3.119, speed 7.57 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   18.6 ahead   -3.9 left (bearing -12.0 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 19.08 s
+  box pedestrian score 0.59  bearing -12.4 deg  17 x 42 px
+fusion: 1 object(s), message at sim 19.08 s
+  fused pedestrian   19.5 ahead   -4.2 left  size 0.0 x 0.0 m
+tracker: 1 track(s) within 30 m, message at sim 19.08 s
+  track    4 pedestrian   19.6 ahead   -4.4 left  speed 1.87
+localization: EKF pose -0.04 m ahead, -0.05 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.32  brake 0.00  steer -0.029
+--- sim 19.33 s (15.75 s from the first tick)
+CARLA: our car x 248.77 y -55.78 yaw -3.140, speed 7.53 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   16.8 ahead   -3.3 left (bearing -11.0 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 19.33 s
+  box pedestrian score 0.65  bearing -11.1 deg  31 x 56 px
+fusion: 0 object(s), message at sim 19.33 s
+tracker: 0 track(s) within 30 m, message at sim 19.33 s
+localization: EKF pose -0.21 m ahead, +0.01 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.75  brake 0.00  steer -0.023
+--- sim 19.58 s (16.00 s from the first tick)
+CARLA: our car x 246.91 y -55.76 yaw 3.131, speed 7.47 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   14.9 ahead   -2.8 left (bearing -10.5 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 0 box(es), message at sim 19.58 s
+fusion: 0 object(s), message at sim 19.58 s
+tracker: 0 track(s) within 30 m, message at sim 19.58 s
+localization: EKF pose -0.10 m ahead, +0.00 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.35  brake 0.00  steer -0.017
+--- sim 19.83 s (16.25 s from the first tick)
+CARLA: our car x 245.04 y -55.72 yaw 3.122, speed 7.50 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   13.1 ahead   -2.3 left (bearing -10.1 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 0 box(es), message at sim 19.83 s
+fusion: 0 object(s), message at sim 19.83 s
+tracker: 0 track(s) within 30 m, message at sim 19.83 s
+localization: EKF pose +0.06 m ahead, -0.03 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.34  brake 0.00  steer -0.006
+--- sim 20.08 s (16.50 s from the first tick)
+CARLA: our car x 243.16 y -55.68 yaw 3.117, speed 7.52 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian   11.2 ahead   -2.0 left (bearing  -9.9 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 20.08 s
+  box pedestrian score 0.59  bearing -10.1 deg  31 x 83 px
+fusion: 0 object(s), message at sim 20.08 s
+tracker: 0 track(s) within 30 m, message at sim 20.08 s
+localization: EKF pose -0.18 m ahead, -0.11 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.33  brake 0.00  steer +0.005
+--- sim 20.33 s (16.75 s from the first tick)
+CARLA: our car x 241.28 y -55.64 yaw 3.118, speed 7.54 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    9.3 ahead   -1.7 left (bearing -10.2 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 20.33 s
+  box pedestrian score 0.83  bearing -10.7 deg  52 x 105 px
+fusion: 1 object(s), message at sim 20.33 s
+  fused pedestrian    8.8 ahead   -1.8 left  size 0.0 x 0.0 m
+tracker: 0 track(s) within 30 m, message at sim 20.33 s
+localization: EKF pose -0.29 m ahead, -0.10 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.33  brake 0.00  steer +0.008
+--- sim 20.58 s (17.00 s from the first tick)
+CARLA: our car x 239.41 y -55.60 yaw 3.124, speed 7.34 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    7.4 ahead   -1.4 left (bearing -10.8 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 20.58 s
+  box pedestrian score 0.84  bearing -10.8 deg  61 x 133 px
+fusion: 1 object(s), message at sim 20.58 s
+  fused pedestrian    7.1 ahead   -1.7 left  size 0.0 x 0.0 m
+tracker: 1 track(s) within 30 m, message at sim 20.58 s
+  track    5 pedestrian    6.9 ahead   -1.7 left  speed 0.67
+localization: EKF pose -0.37 m ahead, -0.22 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.017
+--- sim 20.83 s (17.25 s from the first tick)
+CARLA: our car x 237.62 y -55.59 yaw 3.137, speed 7.01 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    5.6 ahead   -1.2 left (bearing -12.3 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 20.83 s
+  box pedestrian score 0.79  bearing -12.7 deg  68 x 201 px
+fusion: 0 object(s), message at sim 20.83 s
+tracker: 0 track(s) within 30 m, message at sim 20.83 s
+localization: EKF pose -0.00 m ahead, -0.33 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.75  brake 0.00  steer +0.025
+--- sim 21.08 s (17.50 s from the first tick)
+CARLA: our car x 235.91 y -55.61 yaw -3.132, speed 6.74 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    3.9 ahead   -1.0 left (bearing -14.4 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 21.08 s
+  box pedestrian score 0.92  bearing -17.1 deg  161 x 342 px
+fusion: 1 object(s), message at sim 21.08 s
+  fused pedestrian    4.3 ahead   -1.4 left  size 0.0 x 0.0 m
+tracker: 1 track(s) within 30 m, message at sim 21.08 s
+  track    5 pedestrian    4.0 ahead   -1.5 left  speed 1.02
+localization: EKF pose +0.44 m ahead, -0.35 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.018
+--- sim 21.33 s (17.75 s from the first tick)
+CARLA: our car x 234.46 y -55.63 yaw -3.122, speed 3.85 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    2.4 ahead   -0.7 left (bearing -16.8 deg) speed 1.20  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 21.33 s
+  box pedestrian score 0.94  bearing -33.0 deg  319 x 509 px
+fusion: 1 object(s), message at sim 21.33 s
+  fused pedestrian    3.4 ahead   -1.7 left  size 0.0 x 0.0 m
+tracker: 1 track(s) within 30 m, message at sim 21.33 s
+  track    5 pedestrian    3.1 ahead   -1.4 left  speed 1.43
+localization: EKF pose +0.22 m ahead, -0.27 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 0.01  steer +0.011
+--- sim 21.58 s (18.00 s from the first tick)
+CARLA: our car x 233.75 y -55.66 yaw -3.118, speed 2.44 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    2.3 ahead   -0.6 left (bearing -14.8 deg) speed 2.33  size 0.4 x 0.4 m [crossing_ped]
+detector: 1 box(es), message at sim 21.58 s
+  box pedestrian score 0.95  bearing -38.9 deg  555 x 476 px
+fusion: 0 object(s), message at sim 21.58 s
+tracker: 0 track(s) within 30 m, message at sim 21.58 s
+localization: EKF pose +0.41 m ahead, -0.39 m left of the true car
+planner: 1 path(s) published so far
+behavior: LANE_FOLLOW, target 8.00 m/s
+controller: throttle 0.75  brake 0.00  steer +0.026
+--- sim 21.83 s (18.25 s from the first tick)
+CARLA: our car x 233.43 y -55.67 yaw -3.115, speed 0.00 m/s
+CARLA: light ahead Green, stop line nan m ahead
+CARLA: real objects within 30 m: 1
+  truth  344 pedestrian    2.4 ahead   -0.6 left (bearing -13.4 deg) speed 1.58  size 0.4 x 0.4 m [crossing_ped]
+detector: 2 box(es), message at sim 21.83 s
+  box pedestrian score 0.54  bearing -33.2 deg  545 x 261 px
+  box pedestrian score 0.69  bearing -35.7 deg  602 x 450 px
+fusion: 0 object(s), message at sim 21.83 s
+tracker: 0 track(s) within 30 m, message at sim 21.83 s
+localization: EKF pose +0.90 m ahead, -0.36 m left of the true car
+planner: 1 path(s) published so far
+behavior: EMERGENCY_STOP, target 0.00 m/s
+controller: throttle 0.00  brake 1.00  steer +0.014

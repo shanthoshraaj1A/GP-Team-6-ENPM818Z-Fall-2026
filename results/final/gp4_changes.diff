@@ -1,0 +1,29 @@
+diff --git a/ads_pipeline/ads_pipeline/sensor_manager.py b/ads_pipeline/ads_pipeline/sensor_manager.py
+index b7b28bc..656e840 100644
+--- a/ads_pipeline/ads_pipeline/sensor_manager.py
++++ b/ads_pipeline/ads_pipeline/sensor_manager.py
+@@ -459,6 +459,8 @@ class SensorManager(Node):
+ 
+         bp_name = self.get_parameter('vehicle_blueprint').value
+         bp = self.blueprints.find(bp_name)
++        # Final Report: final_scenario.py finds our car by role_name 'ego'.
++        bp.set_attribute('role_name', 'ego')
+         idx = self.get_parameter('spawn_index').value
+         spawn = self.world.get_map().get_spawn_points()[idx]
+         self.vehicle = self.world.try_spawn_actor(bp, spawn)
+diff --git a/ads_pipeline/launch/gp4_launch.py b/ads_pipeline/launch/gp4_launch.py
+index e61ca49..414e5b0 100644
+--- a/ads_pipeline/launch/gp4_launch.py
++++ b/ads_pipeline/launch/gp4_launch.py
+@@ -22,7 +22,10 @@ from launch_ros.parameter_descriptions import ParameterValue
+ OUT_TOPICS = ['/planning/path', '/behavior/state', '/behavior/target_speed',
+               '/control/vehicle_cmd', '/localization/pose', '/localization/odom',
+               '/perception/tracks', '/ground_truth/ego', '/ground_truth/objects',
+-              '/ground_truth/collision', '/ground_truth/traffic_light']
++              '/ground_truth/collision', '/ground_truth/traffic_light',
++              # Final Report: the failure analysis needs the detector's boxes
++              # and the fused objects, not only the tracks.
++              '/perception/detections', '/perception/fused_objects']
+ 
+ 
+ def generate_launch_description():

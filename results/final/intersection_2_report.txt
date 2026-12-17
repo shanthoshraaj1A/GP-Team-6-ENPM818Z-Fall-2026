@@ -1,0 +1,11 @@
+scenario: intersection
+scored drive: 2.7 s to 69.3 s
+    37.79 s  red-light runner released  red_light_runner
+    45.14 s  walker triggered  ped_1
+    45.19 s  walker starts to cross  ped_1
+    45.29 s  walker triggered  ped_2
+    46.29 s  walker starts to cross  ped_2
+perception: 395 of 3415 object sightings (within 40 m, in the camera view) had a track within 2.5 m: 11.6 %
+red_light_runner (id 344): closest 9.33 m at 45.54 s, your car at 6.16 m/s; lowest speed while within 15 m: 2.96 m/s
+ped_1 (id 345): closest 4.01 m at 51.74 s, your car at 0.00 m/s; lowest speed while within 15 m: 0.00 m/s
+ped_2 (id 346): closest 8.53 m at 48.94 s, your car at 0.27 m/s; lowest speed while within 15 m: 0.00 m/s

@@ -1,0 +1,91 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-17-04-32-12-963841-kaustubh-10795
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ros2-1]: process started with pid [10799]
+[INFO] [sensor_manager-2]: process started with pid [10801]
+[INFO] [detector_node-3]: process started with pid [10803]
+[INFO] [gnss_outage-4]: process started with pid [10805]
+[INFO] [localization_node-5]: process started with pid [10807]
+[INFO] [fusion_node-6]: process started with pid [10809]
+[INFO] [tracker_node-7]: process started with pid [10811]
+[INFO] [planner_node-8]: process started with pid [10813]
+[INFO] [behavior_node-9]: process started with pid [10815]
+[INFO] [controller_node-10]: process started with pid [10817]
+[ros2-1] stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797481933.501291640] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[ros2-1] [INFO] [1797481933.503888654] [rosbag2_recorder]: Listening for topics...
+[ros2-1] [INFO] [1797481933.504446485] [rosbag2_recorder]: Recording...
+[ros2-1] [INFO] [1797481933.512221147] [rosbag2_recorder]: Event publisher thread: Starting
+[ros2-1] [INFO] [1797481933.605985347] [rosbag2_recorder]: Subscribed to topic '/behavior/state'
+[ros2-1] [INFO] [1797481933.607714180] [rosbag2_recorder]: Subscribed to topic '/perception/fused_objects'
+[ros2-1] [INFO] [1797481933.608455574] [rosbag2_recorder]: Subscribed to topic '/control/vehicle_cmd'
+[ros2-1] [INFO] [1797481933.609731077] [rosbag2_recorder]: Subscribed to topic '/localization/odom'
+[ros2-1] [INFO] [1797481933.611060504] [rosbag2_recorder]: Subscribed to topic '/localization/pose'
+[ros2-1] [INFO] [1797481933.612325247] [rosbag2_recorder]: Subscribed to topic '/perception/tracks'
+[ros2-1] [INFO] [1797481933.713585419] [rosbag2_recorder]: Subscribed to topic '/behavior/target_speed'
+[ros2-1] [INFO] [1797481933.814588965] [rosbag2_recorder]: Subscribed to topic '/planning/path'
+[ros2-1] [INFO] [1797481935.120889774] [rosbag2_recorder]: Subscribed to topic '/perception/detections'
+[detector_node-3] [INFO] [1797481935.122451809] [detector_node]: detector_node: yolo from yolov8s.pt, confidence 0.50, device cuda
+[sensor_manager-2] [INFO] [1797481937.125790559] [sensor_manager]: Spawned vehicle.toyota.prius at spawn point 74.
+[sensor_manager-2] [INFO] [1797481937.128804437] [sensor_manager]: RGB camera sensor attached.
+[sensor_manager-2] [INFO] [1797481937.131127102] [sensor_manager]: Depth camera sensor attached.
+[sensor_manager-2] [INFO] [1797481937.132564546] [sensor_manager]: Semantic segmentation camera sensor attached.
+[sensor_manager-2] [INFO] [1797481937.133530556] [sensor_manager]: LiDAR sensor attached.
+[sensor_manager-2] [INFO] [1797481937.134124775] [sensor_manager]: Radar sensor attached.
+[sensor_manager-2] [INFO] [1797481937.134645439] [sensor_manager]: GNSS sensor attached.
+[sensor_manager-2] [INFO] [1797481937.135201644] [sensor_manager]: IMU sensor attached.
+[sensor_manager-2] [INFO] [1797481937.160521971] [sensor_manager]: Ground truth enabled.
+[ros2-1] [INFO] [1797481937.234410366] [rosbag2_recorder]: Subscribed to topic '/ground_truth/collision'
+[ros2-1] [INFO] [1797481937.234861114] [rosbag2_recorder]: Subscribed to topic '/ground_truth/objects'
+[ros2-1] [INFO] [1797481937.235228986] [rosbag2_recorder]: Subscribed to topic '/ground_truth/ego'
+[ros2-1] [INFO] [1797481937.235529370] [rosbag2_recorder]: Subscribed to topic '/ground_truth/traffic_light'
+[ros2-1] [INFO] [1797481937.235540825] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[sensor_manager-2] [INFO] [1797481937.796158160] [sensor_manager]: Spawned 138 traffic actors (seed 818).
+[sensor_manager-2] [INFO] [1797481937.798324895] [sensor_manager]: Lock step on: ticks wait for /control/vehicle_cmd (timeout 2.0 s).
+[sensor_manager-2] [INFO] [1797481937.798882363] [sensor_manager]: sensor_manager ready
+[planner_node-8] [INFO] [1797481942.527954713] [planner_node]: route: 63 nodes, 62 expanded (first pose)
+[sensor_manager-2] [INFO] [1797482063.289977352] [sensor_manager]: 100.0 s of simulated time done; shutting down.
+[sensor_manager-2] [INFO] [1797482063.292907897] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks
+[sensor_manager-2] [INFO] [1797482063.293418179] [sensor_manager]: destroying 147 actors
+[sensor_manager-2] ERROR: failed to destroy actor 315 : unable to destroy actor: not found 
+[sensor_manager-2] ERROR: failed to destroy actor 295 : unable to destroy actor: not found 
+[sensor_manager-2] ERROR: failed to destroy actor 266 : unable to destroy actor: not found 
+[sensor_manager-2] ERROR: failed to destroy actor 246 : unable to destroy actor: not found 
+[sensor_manager-2] terminate called after throwing an instance of 'std::runtime_error'
+[sensor_manager-2]   what():  trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+[ERROR] [sensor_manager-2]: process has died [pid 10801, exit code -6, cmd '/root/enpm818z_ws/install/ads_pipeline/lib/ads_pipeline/sensor_manager --ros-args --params-file /root/enpm818z_ws/src/GP1_Team1/ads_pipeline/config/carla_config.yaml --params-file /tmp/launch_params_w3cbyhjd'].
+[INFO] [controller_node-10]: sending signal 'SIGINT' to process[controller_node-10]
+[INFO] [behavior_node-9]: sending signal 'SIGINT' to process[behavior_node-9]
+[INFO] [planner_node-8]: sending signal 'SIGINT' to process[planner_node-8]
+[INFO] [tracker_node-7]: sending signal 'SIGINT' to process[tracker_node-7]
+[INFO] [fusion_node-6]: sending signal 'SIGINT' to process[fusion_node-6]
+[INFO] [localization_node-5]: sending signal 'SIGINT' to process[localization_node-5]
+[INFO] [gnss_outage-4]: sending signal 'SIGINT' to process[gnss_outage-4]
+[INFO] [detector_node-3]: sending signal 'SIGINT' to process[detector_node-3]
+[INFO] [ros2-1]: sending signal 'SIGINT' to process[ros2-1]
+[ros2-1] [INFO] [1797482063.472131769] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[ros2-1] [INFO] [1797482063.474258064] [rosbag2_recorder]: Event publisher thread: Exiting
+[ros2-1] [INFO] [1797482063.474328702] [rosbag2_recorder]: Recording stopped
+[detector_node-3] Traceback (most recent call last):
+[detector_node-3]   File "/root/enpm818z_ws/install/ads_pipeline/lib/ads_pipeline/detector_node", line 33, in <module>
+[detector_node-3]     sys.exit(load_entry_point('ads-pipeline==0.1.0', 'console_scripts', 'detector_node')())
+[detector_node-3]   File "/root/enpm818z_ws/install/ads_pipeline/lib/python3.10/site-packages/ads_pipeline/detector_node.py", line 102, in main
+[detector_node-3]     rclpy.spin(node)
+[detector_node-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[detector_node-3]     executor.spin_once()
+[detector_node-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[detector_node-3]     self._spin_once_impl(timeout_sec)
+[detector_node-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[detector_node-3]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[detector_node-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[detector_node-3]     return next(self._cb_iter)
+[detector_node-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[detector_node-3]     raise ExternalShutdownException()
+[detector_node-3] rclpy.executors.ExternalShutdownException
+[INFO] [controller_node-10]: process has finished cleanly [pid 10817]
+[INFO] [behavior_node-9]: process has finished cleanly [pid 10815]
+[INFO] [gnss_outage-4]: process has finished cleanly [pid 10805]
+[INFO] [ros2-1]: process has finished cleanly [pid 10799]
+[INFO] [localization_node-5]: process has finished cleanly [pid 10807]
+[INFO] [tracker_node-7]: process has finished cleanly [pid 10811]
+[INFO] [planner_node-8]: process has finished cleanly [pid 10813]
+[INFO] [fusion_node-6]: process has finished cleanly [pid 10809]
+[ERROR] [detector_node-3]: process has died [pid 10803, exit code 1, cmd '/root/enpm818z_ws/install/ads_pipeline/lib/ads_pipeline/detector_node --ros-args --params-file /tmp/launch_params_lzlls_ay'].

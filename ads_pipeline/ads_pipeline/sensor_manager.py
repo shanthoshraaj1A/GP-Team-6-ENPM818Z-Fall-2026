@@ -459,6 +459,8 @@ class SensorManager(Node):
 
         bp_name = self.get_parameter('vehicle_blueprint').value
         bp = self.blueprints.find(bp_name)
+        # Final Report: final_scenario.py finds our car by role_name 'ego'.
+        bp.set_attribute('role_name', 'ego')
         idx = self.get_parameter('spawn_index').value
         spawn = self.world.get_map().get_spawn_points()[idx]
         self.vehicle = self.world.try_spawn_actor(bp, spawn)

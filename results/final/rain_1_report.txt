@@ -1,0 +1,4 @@
+scenario: rain
+scored drive: 3.1 s to 71.2 s
+weather read back from CARLA: cloudiness 100, precipitation 100, precipitation_deposits 100, wetness 100, wind_intensity 100, fog_density 40, fog_distance 5, sun_altitude_angle 20
+perception: 289 of 982 object sightings (within 40 m, in the camera view) had a track within 2.5 m: 29.4 %

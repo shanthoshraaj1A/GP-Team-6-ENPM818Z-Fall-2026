@@ -1,0 +1,21 @@
+run crossing_tta2 (scenario crossing); sim time = the scenario log clock
+first tick 3.18 s; scored drive ends 26.23 s (arrived after 23.05 s)
+  log    3.48 s  walker spawned name crossing_ped, id 344, moved_along_m 0.0, from_map [232.0, -51.5], to_map [232.0, -63.5]
+[crossing_ped] (CARLA id 344)
+    19.23 s  walker triggered: car 7.57 m/s, 15.7 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+    19.28 s  walker starts to cross: car 7.57 m/s, 15.3 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+    29.38 s  walker reached the far side: car 0.00 m/s, 37.7 m from it, behavior STOP (target 0.00 m/s)
+  in view (40 m, camera): first at 15.98 s, 101 ticks
+  detector box: first at 17.68 s; in view with one: 32 of 101 (32 %)
+  fused object: first at 17.68 s; in view with one: 40 of 101 (40 %)
+  track: first at 18.18 s; in view with one: 38 of 101 (38 %)
+  first STOP after it started: 26.23 s (+6.95 s), car 4.01 m/s, 35.1 m from it
+  first brake after it started: 24.18 s (+4.90 s), brake 0.98
+  behavior from 1 s before to 8 s after: 18.33 LANE_FOLLOW (8.0), 26.23 STOP (8.0)
+  car did not stop within 20 m of it after it started
+  closest 2.23 m at 21.28 s, car 7.57 m/s; lowest speed within 15 m: 7.56 m/s
+  car nearest its crossing point (232.0, -55.84): 21.23 s (0.2 m), 7.57 m/s
+collisions (CARLA sensor, scored drive): 0
+time in each behavior state (scored drive): LANE_FOLLOW 23.15 s, STOP 0.05 s
+time stopped (below 0.1 m/s): 0.35 s
+per message (scored drive): 0.25 boxes, 0.23 fused objects, 0.20 tracks

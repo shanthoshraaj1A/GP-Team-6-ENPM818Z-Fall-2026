@@ -1,0 +1,389 @@
+{
+  "clear": {
+    "rgb": 600,
+    "meta": 600,
+    "depth": 600,
+    "semantic": 600,
+    "annotations": {
+      "vehicle": 985,
+      "pedestrian": 325
+    },
+    "yolo": {
+      "frames": 600,
+      "weights": "yolov8s.pt",
+      "median_ms": 8.813730513793416
+    },
+    "detr": {
+      "frames": 600,
+      "weights": "rtdetr-l.pt",
+      "median_ms": 34.471941500669345
+    }
+  },
+  "runs": {
+    "crossing_1": {
+      "all_ego": 2000,
+      "scored_ego": 537,
+      "first_s": 2.739,
+      "arrival_s": 29.539,
+      "lights": []
+    },
+    "crossing_2": {
+      "all_ego": 2000,
+      "scored_ego": 543,
+      "first_s": 3.245,
+      "arrival_s": 30.345,
+      "lights": []
+    },
+    "crossing_tta2": {
+      "all_ego": 2000,
+      "scored_ego": 462,
+      "first_s": 3.179,
+      "arrival_s": 26.229,
+      "lights": []
+    },
+    "crossing_tta2p5": {
+      "all_ego": 2000,
+      "scored_ego": 473,
+      "first_s": 3.626,
+      "arrival_s": 27.226,
+      "lights": []
+    },
+    "crossing_tta3": {
+      "all_ego": 2000,
+      "scored_ego": 467,
+      "first_s": 2.682,
+      "arrival_s": 25.982,
+      "lights": []
+    },
+    "crossing_tta3_2": {
+      "all_ego": 2000,
+      "scored_ego": 577,
+      "first_s": 2.918,
+      "arrival_s": 31.718,
+      "lights": []
+    },
+    "crossing_tta3p5": {
+      "all_ego": 2000,
+      "scored_ego": 537,
+      "first_s": 3.575,
+      "arrival_s": 30.375,
+      "lights": []
+    },
+    "crossing_tta3p5_2": {
+      "all_ego": 2000,
+      "scored_ego": 579,
+      "first_s": 2.722,
+      "arrival_s": 31.622,
+      "lights": []
+    },
+    "intersection_1": {
+      "all_ego": 3000,
+      "scored_ego": 1334,
+      "first_s": 2.686,
+      "arrival_s": 69.336,
+      "lights": [
+        {
+          "event": "green",
+          "sim_s": 32.736,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 15.52
+        },
+        {
+          "event": "crossing",
+          "sim_s": 40.436,
+          "state": "Green",
+          "speed_mps": 2.7957,
+          "stop_line_m": -0.12
+        },
+        {
+          "event": "green",
+          "sim_s": 62.936,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 14.77
+        }
+      ]
+    },
+    "intersection_2": {
+      "all_ego": 3000,
+      "scored_ego": 1333,
+      "first_s": 2.743,
+      "arrival_s": 69.343,
+      "lights": [
+        {
+          "event": "green",
+          "sim_s": 32.793,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 15.53
+        },
+        {
+          "event": "crossing",
+          "sim_s": 40.293,
+          "state": "Green",
+          "speed_mps": 5.6443,
+          "stop_line_m": -0.08
+        },
+        {
+          "event": "green",
+          "sim_s": 62.993,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 15.47
+        }
+      ]
+    },
+    "rain_1": {
+      "all_ego": 3000,
+      "scored_ego": 1362,
+      "first_s": 3.101,
+      "arrival_s": 71.151,
+      "lights": [
+        {
+          "event": "green",
+          "sim_s": 48.251,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 1.0
+        },
+        {
+          "event": "crossing",
+          "sim_s": 49.401,
+          "state": "Green",
+          "speed_mps": 2.1561,
+          "stop_line_m": -0.08
+        },
+        {
+          "event": "green",
+          "sim_s": 63.351,
+          "state": "Green",
+          "speed_mps": 0.0004,
+          "stop_line_m": 1.02
+        },
+        {
+          "event": "crossing",
+          "sim_s": 64.351,
+          "state": "Green",
+          "speed_mps": 2.0911,
+          "stop_line_m": -0.01
+        }
+      ]
+    },
+    "rain_2": {
+      "all_ego": 3000,
+      "scored_ego": 1362,
+      "first_s": 3.196,
+      "arrival_s": 71.246,
+      "lights": [
+        {
+          "event": "green",
+          "sim_s": 48.346,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 1.0
+        },
+        {
+          "event": "crossing",
+          "sim_s": 49.546,
+          "state": "Green",
+          "speed_mps": 2.2164,
+          "stop_line_m": -0.08
+        },
+        {
+          "event": "green",
+          "sim_s": 63.446,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 1.0
+        },
+        {
+          "event": "crossing",
+          "sim_s": 64.646,
+          "state": "Green",
+          "speed_mps": 2.156,
+          "stop_line_m": -0.08
+        }
+      ]
+    },
+    "rain_baseline": {
+      "all_ego": 3000,
+      "scored_ego": 1362,
+      "first_s": 3.318,
+      "arrival_s": 71.368,
+      "lights": [
+        {
+          "event": "green",
+          "sim_s": 48.468,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 1.0
+        },
+        {
+          "event": "crossing",
+          "sim_s": 49.618,
+          "state": "Green",
+          "speed_mps": 2.2159,
+          "stop_line_m": -0.08
+        },
+        {
+          "event": "green",
+          "sim_s": 63.568,
+          "state": "Green",
+          "speed_mps": 0.0,
+          "stop_line_m": 0.95
+        },
+        {
+          "event": "crossing",
+          "sim_s": 64.668,
+          "state": "Green",
+          "speed_mps": 2.0819,
+          "stop_line_m": -0.02
+        }
+      ]
+    }
+  },
+  "replay": {
+    "run": "crossing_tta3",
+    "contact_s": 20.582,
+    "verified_track_messages": 360,
+    "before_contact": 21,
+    "baseline_matches": 9,
+    "variant_matches": 21,
+    "frames": [
+      {
+        "t": 19.532,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.582,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.632,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 19.682,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.732,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 19.782,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.832,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.882,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 19.932,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 19.982,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.032,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.082,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.132,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.182,
+        "base_match": false,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 20.232,
+        "base_match": false,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 20.282,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 20.332,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.382,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 20.432,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.482,
+        "base_match": true,
+        "variant_match": true,
+        "added": 0
+      },
+      {
+        "t": 20.532,
+        "base_match": false,
+        "variant_match": true,
+        "added": 1
+      },
+      {
+        "t": 20.582,
+        "base_match": false,
+        "variant_match": false,
+        "added": 0
+      }
+    ]
+  },
+  "scored_ego": 10928
+}

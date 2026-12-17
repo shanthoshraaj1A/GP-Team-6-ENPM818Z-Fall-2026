@@ -1,0 +1,30 @@
+1. Lookahead, offline (bicycle_sim.track, test_data/curve.npz, 8 m/s)
+   lookahead 3 m: max cross-track 0.195 m (page reference 0.195), mean 0.019 m, 18.1 s
+   lookahead 4 m: max cross-track 0.315 m (page reference -), mean 0.022 m, 18.1 s
+   lookahead 5 m: max cross-track 0.458 m (page reference 0.458), mean 0.027 m, 18.1 s
+   lookahead 6 m: max cross-track 0.584 m (page reference -), mean 0.041 m, 18.1 s
+   lookahead 8 m: max cross-track 0.821 m (page reference 0.821), mean 0.093 m, 18.0 s
+   with pose noise (sigma 0.25 m per axis, 0.5 s time constant, 5 seeds):
+   lookahead 3 m: max cross-track 0.713 m, mean 0.170 m, steering-command change per step (std) 0.1145
+   lookahead 5 m: max cross-track 0.606 m, mean 0.146 m, steering-command change per step (std) 0.0435
+   lookahead 8 m: max cross-track 0.930 m, mean 0.172 m, steering-command change per step (std) 0.0222
+   in CARLA the lookahead is max(5.0 m, 1.0 s x speed): 7.5 m at 7.5 m/s
+
+2. PID (Kp 0.5, Ki 0.05, Kd 0.1, windup limit 2.0)
+   ekf: 46.9 s of steady cruise at target 8.0 m/s: median speed 7.57 m/s (error 0.43 m/s), median throttle 0.317; max speed of the run 7.57 m/s
+      Kp x error = 0.217; Ki x windup limit = 0.100; sum 0.317 (the integral is at its limit)
+   truth: 42.4 s of steady cruise at target 8.0 m/s: median speed 7.56 m/s (error 0.44 m/s), median throttle 0.321; max speed of the run 7.59 m/s
+      Kp x error = 0.219; Ki x windup limit = 0.100; sum 0.319 (the integral is at its limit)
+
+3. lookahead_s: seconds while moving (> 1 m/s) after the first path
+   (react: tracks put an object within 15 m ahead; real: CARLA has an object within 2 m of the path, 15 m ahead)
+   ekf (84.1 s moving):
+      vehicles 1 s, pedestrians 1 s          react with real object  1.30 s, react with none  0.25 s, real object but no reaction  5.50 s
+      vehicles 2 s, pedestrians 1 s (used)   react with real object  1.30 s, react with none  0.45 s, real object but no reaction  5.50 s
+      vehicles 3 s, pedestrians 1 s          react with real object  1.30 s, react with none  0.65 s, real object but no reaction  5.50 s
+      vehicles 2 s, pedestrians 2 s          react with real object  1.30 s, react with none  0.45 s, real object but no reaction  5.50 s
+   truth (82.2 s moving):
+      vehicles 1 s, pedestrians 1 s          react with real object  1.00 s, react with none  0.40 s, real object but no reaction  0.00 s
+      vehicles 2 s, pedestrians 1 s (used)   react with real object  1.00 s, react with none  0.60 s, real object but no reaction  0.00 s
+      vehicles 3 s, pedestrians 1 s          react with real object  1.00 s, react with none  0.50 s, real object but no reaction  0.00 s
+      vehicles 2 s, pedestrians 2 s          react with real object  1.00 s, react with none  0.70 s, real object but no reaction  0.00 s

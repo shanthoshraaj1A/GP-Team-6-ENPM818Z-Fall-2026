@@ -1,0 +1,134 @@
+[
+  {
+    "t": 19.532,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.582,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.632,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 19.682,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.732,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 19.782,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.832,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.882,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 19.932,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 19.982,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.032,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.082,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.132,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.182,
+    "base_match": false,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 20.232,
+    "base_match": false,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 20.282,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 20.332,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.382,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 20.432,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.482,
+    "base_match": true,
+    "variant_match": true,
+    "added": 0
+  },
+  {
+    "t": 20.532,
+    "base_match": false,
+    "variant_match": true,
+    "added": 1
+  },
+  {
+    "t": 20.582,
+    "base_match": false,
+    "variant_match": false,
+    "added": 0
+  }
+]

@@ -1,0 +1,51 @@
+{
+ "scenario": "crossing",
+ "events": [
+  {
+   "sim_t": 3.395,
+   "what": "walker spawned",
+   "name": "crossing_ped",
+   "id": 344,
+   "moved_along_m": 0.0,
+   "from_map": [
+    232.0,
+    -51.5
+   ],
+   "to_map": [
+    232.0,
+    -63.5
+   ]
+  },
+  {
+   "sim_t": 17.295,
+   "what": "walker triggered",
+   "name": "crossing_ped",
+   "ego_to_crossing_m": 30.2,
+   "ego_speed": 7.57
+  },
+  {
+   "sim_t": 17.345,
+   "what": "walker starts to cross",
+   "name": "crossing_ped"
+  },
+  {
+   "sim_t": 27.445,
+   "what": "walker reached the far side",
+   "name": "crossing_ped"
+  }
+ ],
+ "actors": {
+  "crossing_ped": 344
+ },
+ "weather": {
+  "cloudiness": 60.0,
+  "precipitation": 40.0,
+  "precipitation_deposits": 40.0,
+  "wetness": 80.0,
+  "wind_intensity": 30.0,
+  "fog_density": 5.0,
+  "fog_distance": 0.75,
+  "sun_altitude_angle": 20.0
+ },
+ "last_sim_t": 105.389
+}

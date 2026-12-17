@@ -1,0 +1,49 @@
+run,action,actor,sim_s,speed_mps,state,target_mps,in_scored_drive
+crossing_1,walker spawned,crossing_ped,2.789,1.4713116343052532e-06,LANE_FOLLOW,2.0,True
+crossing_1,walker triggered,crossing_ped,16.789,7.566002878213611,LANE_FOLLOW,8.0,True
+crossing_1,walker starts to cross,crossing_ped,16.839,7.5662528671866776,LANE_FOLLOW,8.0,True
+crossing_1,walker reached the far side,crossing_ped,26.939,7.410436398976902,LANE_FOLLOW,8.0,True
+crossing_2,walker spawned,crossing_ped,3.395,3.9958150184824693e-07,LANE_FOLLOW,2.0,True
+crossing_2,walker triggered,crossing_ped,17.295,7.566046693744425,LANE_FOLLOW,8.0,True
+crossing_2,walker starts to cross,crossing_ped,17.345,7.566293417598336,LANE_FOLLOW,8.0,True
+crossing_2,walker reached the far side,crossing_ped,27.445,7.4479428651204325,LANE_FOLLOW,8.0,True
+intersection_1,car spawned,red_light_runner,5.336,1.816739546954247,LANE_FOLLOW,8.0,True
+intersection_1,walker spawned,ped_1,5.336,1.816739546954247,LANE_FOLLOW,8.0,True
+intersection_1,walker spawned,ped_2,5.336,1.816739546954247,LANE_FOLLOW,8.0,True
+intersection_1,red-light runner released,red_light_runner,37.986,3.894809255764078,LANE_FOLLOW,8.0,True
+intersection_1,walker triggered,ped_1,45.336,5.4901902364838735,LANE_FOLLOW,8.0,True
+intersection_1,walker starts to cross,ped_1,45.386,5.561229136933163,LANE_FOLLOW,8.0,True
+intersection_1,walker triggered,ped_2,45.536,5.785734429206641,LANE_FOLLOW,8.0,True
+intersection_1,walker starts to cross,ped_2,46.536,7.049461446589806,LANE_FOLLOW,8.0,True
+intersection_2,car spawned,red_light_runner,5.443,1.8938597481133814,LANE_FOLLOW,8.0,True
+intersection_2,walker spawned,ped_1,5.443,1.8938597481133814,LANE_FOLLOW,8.0,True
+intersection_2,walker spawned,ped_2,5.443,1.8938597481133814,LANE_FOLLOW,8.0,True
+intersection_2,red-light runner released,red_light_runner,37.793,3.877330385698283,LANE_FOLLOW,8.0,True
+intersection_2,walker triggered,ped_1,45.143,5.378210255028578,LANE_FOLLOW,8.0,True
+intersection_2,walker starts to cross,ped_1,45.193,5.469997672162979,LANE_FOLLOW,8.0,True
+intersection_2,walker triggered,ped_2,45.293,5.661436211514679,LANE_FOLLOW,8.0,True
+intersection_2,walker starts to cross,ped_2,46.293,7.02155985213392,OBSTACLE_AVOIDANCE,3.0,True
+rain_1,weather set,,3.151,1.4713864402558907e-06,LANE_FOLLOW,2.0,True
+rain_2,weather set,,3.446,9.238558882816822e-08,LANE_FOLLOW,2.0,True
+crossing_tta3p5,walker spawned,crossing_ped,3.825,1.039924649521862e-08,LANE_FOLLOW,2.0,True
+crossing_tta3p5,walker triggered,crossing_ped,18.075,7.5663079021963044,LANE_FOLLOW,8.0,True
+crossing_tta3p5,walker starts to cross,crossing_ped,18.125,7.566386075930221,LANE_FOLLOW,8.0,True
+crossing_tta3p5_2,walker spawned,crossing_ped,2.972,1.039924649521862e-08,LANE_FOLLOW,2.0,True
+crossing_tta3p5_2,walker triggered,crossing_ped,17.272,7.566185641872146,LANE_FOLLOW,8.0,True
+crossing_tta3p5_2,walker starts to cross,crossing_ped,17.322,7.566323953891898,LANE_FOLLOW,8.0,True
+crossing_tta3p5_2,walker reached the far side,crossing_ped,27.422,7.4011027056727725,OBSTACLE_AVOIDANCE,3.0,True
+crossing_tta3,walker spawned,crossing_ped,2.932,1.039924649521862e-08,LANE_FOLLOW,2.0,True
+crossing_tta3,walker triggered,crossing_ped,17.732,7.566363541843651,LANE_FOLLOW,8.0,True
+crossing_tta3,walker starts to cross,crossing_ped,17.782,7.566274314642329,LANE_FOLLOW,8.0,True
+crossing_tta3_2,walker spawned,crossing_ped,3.018,6.840495611107374e-07,LANE_FOLLOW,2.0,True
+crossing_tta3_2,walker triggered,crossing_ped,17.918,7.566305808183567,LANE_FOLLOW,8.0,True
+crossing_tta3_2,walker starts to cross,crossing_ped,17.968,7.566293541500155,LANE_FOLLOW,8.0,True
+crossing_tta3_2,walker reached the far side,crossing_ped,28.068,2.7953984181501785,LANE_FOLLOW,8.0,True
+crossing_tta2p5,walker spawned,crossing_ped,4.026,0.36560925953245266,LANE_FOLLOW,2.0,True
+crossing_tta2p5,walker triggered,crossing_ped,19.276,7.4417238721458405,LANE_FOLLOW,8.0,True
+crossing_tta2p5,walker starts to cross,crossing_ped,19.326,7.515738549243745,LANE_FOLLOW,8.0,True
+crossing_tta2p5,walker reached the far side,crossing_ped,29.426,,,,False
+crossing_tta2,walker spawned,crossing_ped,3.479,6.010494398808492e-08,LANE_FOLLOW,2.0,True
+crossing_tta2,walker triggered,crossing_ped,19.229,7.565937986976241,LANE_FOLLOW,8.0,True
+crossing_tta2,walker starts to cross,crossing_ped,19.279,7.565664764713341,LANE_FOLLOW,8.0,True
+crossing_tta2,walker reached the far side,crossing_ped,29.379,,,,False

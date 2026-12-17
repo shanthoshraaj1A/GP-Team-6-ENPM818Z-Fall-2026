@@ -1,0 +1,24 @@
+run crossing_tta3 (scenario crossing); sim time = the scenario log clock
+first tick 2.68 s; scored drive ends 25.98 s (arrived after 23.30 s)
+  log    2.93 s  walker spawned name crossing_ped, id 344, moved_along_m 0.0, from_map [232.0, -51.5], to_map [232.0, -63.5]
+[crossing_ped] (CARLA id 344)
+    17.73 s  walker triggered: car 7.57 m/s, 23.0 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+    17.78 s  walker starts to cross: car 7.57 m/s, 22.6 m from it, behavior LANE_FOLLOW (target 8.00 m/s)
+  in view (40 m, camera): first at 15.48 s, 106 ticks
+  detector box: first at 17.43 s; in view with one: 35 of 106 (33 %)
+  fused object: first at 17.43 s; in view with one: 26 of 106 (25 %)
+  track: first at 18.73 s; in view with one: 16 of 106 (15 %)
+  first OBSTACLE_AVOIDANCE after it started: 19.53 s (+1.75 s), car 7.57 m/s, 9.3 m from it
+  first brake after it started: 19.53 s (+1.75 s), brake 1.00
+  behavior from 1 s before to 8 s after: 16.78 LANE_FOLLOW (8.0), 19.53 OBSTACLE_AVOIDANCE (3.0), 19.63 LANE_FOLLOW (8.0), 19.68 OBSTACLE_AVOIDANCE (3.0), 19.73 LANE_FOLLOW (8.0), 19.78 EMERGENCY_STOP (0.0), 19.93 LANE_FOLLOW (8.0), 20.28 EMERGENCY_STOP (0.0), 20.33 LANE_FOLLOW (8.0), 20.38 EMERGENCY_STOP (0.0), 20.43 LANE_FOLLOW (8.0), 20.48 EMERGENCY_STOP (0.0), 20.53 LANE_FOLLOW (8.0)
+  car did not stop within 20 m of it after it started
+  closest 1.05 m at 20.88 s, car 6.66 m/s; lowest speed within 15 m: 6.30 m/s
+  car nearest its crossing point (232.0, -55.84): 20.88 s (0.1 m), 6.66 m/s
+collisions (CARLA sensor, scored drive): 4
+  20.58 s  walker.pedestrian.0022, car 6.47 m/s, nearest object 344 (pedestrian) 2.3 m
+  20.83 s  walker.pedestrian.0022, car 6.59 m/s, nearest object 344 (pedestrian) 1.1 m
+  20.88 s  walker.pedestrian.0022, car 6.66 m/s, nearest object 344 (pedestrian) 1.0 m
+  20.93 s  walker.pedestrian.0022, car 6.72 m/s, nearest object 344 (pedestrian) 1.1 m
+time in each behavior state (scored drive): EMERGENCY_STOP 0.30 s, LANE_FOLLOW 22.95 s, OBSTACLE_AVOIDANCE 0.15 s, STOP 0.05 s
+time stopped (below 0.1 m/s): 0.35 s
+per message (scored drive): 0.24 boxes, 0.11 fused objects, 0.07 tracks

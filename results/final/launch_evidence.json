@@ -1,0 +1,93 @@
+{
+  "crossing_1": [
+    "[sensor_manager-2] [INFO] [1797480491.785538467] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797480491.785896680] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797480491.955180960] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_2": [
+    "[sensor_manager-2] [INFO] [1797480649.200556746] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797480649.201158182] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797480649.369544274] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "intersection_1": [
+    "[sensor_manager-2] [INFO] [1797480869.067578364] [sensor_manager]: 150.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797480869.068079578] [sensor_manager]: Lock step: 0 timeouts in 3000 ticks",
+    "[ros2-1] [INFO] [1797480869.239060385] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "intersection_2": [
+    "[sensor_manager-2] [INFO] [1797481093.182213527] [sensor_manager]: 150.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797481093.182583107] [sensor_manager]: Lock step: 0 timeouts in 3000 ticks",
+    "[ros2-1] [INFO] [1797481093.369997463] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "rain_baseline": [
+    "[sensor_manager-2] [INFO] [1797479439.892513402] [sensor_manager]: 150.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797479439.893128819] [sensor_manager]: Lock step: 0 timeouts in 3000 ticks",
+    "[ros2-1] [INFO] [1797479440.168331878] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "rain_1": [
+    "[sensor_manager-2] [INFO] [1797480038.408946553] [sensor_manager]: 150.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797480038.409294223] [sensor_manager]: Lock step: 0 timeouts in 3000 ticks",
+    "[ros2-1] [INFO] [1797480038.602186125] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "rain_2": [
+    "[sensor_manager-2] [INFO] [1797480330.951371230] [sensor_manager]: 150.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797480330.951926535] [sensor_manager]: Lock step: 0 timeouts in 3000 ticks",
+    "[ros2-1] [INFO] [1797480331.146712781] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta3p5": [
+    "[sensor_manager-2] [INFO] [1797482063.289977352] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797482063.292907897] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797482063.474328702] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta3p5_2": [
+    "[sensor_manager-2] [INFO] [1797482404.105059057] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797482404.105709849] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797482404.290770279] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta3": [
+    "[sensor_manager-2] [INFO] [1797481559.446252948] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797481559.446627166] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797481559.657776857] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta3_2": [
+    "[sensor_manager-2] [INFO] [1797482226.133930557] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797482226.134533466] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797482226.310885541] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta2p5": [
+    "[sensor_manager-2] [INFO] [1797481719.431463627] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797481719.432109575] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797481719.622396890] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ],
+  "crossing_tta2": [
+    "[sensor_manager-2] [INFO] [1797481882.397810626] [sensor_manager]: 100.0 s of simulated time done; shutting down.",
+    "[sensor_manager-2] [INFO] [1797481882.398162764] [sensor_manager]: Lock step: 0 timeouts in 2000 ticks",
+    "[ros2-1] [INFO] [1797481882.588428393] [rosbag2_recorder]: Recording stopped",
+    "[detector_node-3]     raise ExternalShutdownException()",
+    "[detector_node-3] rclpy.executors.ExternalShutdownException"
+  ]
+}
