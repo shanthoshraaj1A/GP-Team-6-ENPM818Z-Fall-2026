@@ -1,3 +1,21 @@
+# ENPM818Z Final Report | Closed-loop driving in Town01
+
+[Scores for all runs](results/final/runs.csv) · [Crossing boundary runs](results/final/boundary.csv) · [Code changes since gp4-final](results/final/gp4_changes.diff)
+
+For the final report I ran my GP4 pipeline through the course's three Town01 scenarios: two runs each of `intersection`, `crossing` and `rain`, one run of the rain route with no script (`rain_baseline`), and six harder crossing runs for the failure boundary (`tta_s` from 3.5 s down to 2.0 s). The car finished the route in all 13 runs, including the two boundary runs where it hit the pedestrian. The report is `final_report.pdf`, submitted on Canvas.
+
+Everything for the final report is on the `Final-Report` branch, which starts from the tag `gp4-final` (`adf22bd`), and the submission commit is tagged `final-report`. The pipeline changed in two places since `gp4-final`: `sensor_manager.py` gives the car the role name `ego`, so the course's scenario script can find it, and `gp4_launch.py` also records `/perception/detections` and `/perception/fused_objects`.
+
+Each run has three files in `results/final/`: `<run>_metrics.json`, `<run>.json` (the scenario script's log) and `<run>_report.txt`. The baseline has no script, so it has no log. `results/final/final_scenario_hard.py` is the course's scenario script with one number changed (`tta_s` 4.0 to 3.5). The scripts that made the other tables and figures are in `ads_pipeline/tools/final/` and `analysis/`. The bags are not in the repo.
+
+## Final report AI disclosure
+
+**Shanthosh Raaj Mohanram Mageswari, Team 6**
+
+I used Claude Code (Anthropic) to assist with the preparation and refinement of the final report. The report content and figures were developed and implemented by me.
+
+---
+
 ## GP4: Planning & Control
 
 For GP4 I closed the loop: the pipeline from GP3 now plans a route, decides what to do, and drives the car in CARLA. I used rig A's values: route `routes/A.yaml` (spawn index 71, 535.2 m, two traffic lights) and `vehicle.toyota.prius` (wheelbase 2.819 m, rear axle 1.399 m behind the car's origin). Everything for GP4 is on the `gp4` branch, and my report is `gp4_report.pdf`.
